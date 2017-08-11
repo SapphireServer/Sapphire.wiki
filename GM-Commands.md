@@ -20,7 +20,7 @@ This place will be used to document currently implemented //gm commands
 |     Item|  `//gm item <itemid>`     | Adds an item into the inventory of a player         |
 |     Jump|  `//gm jump <playerid>`     | Teleports to a given player |
 |     Weather| `//gm weather <weatherid>`      | Sets the weather active in the current zone  |
-|     TeriInfo| `//gm teriinfo`      | Gives general information about the current zone        |
+|     TeriInfo| `//gm teri_info`      | Gives general information about the current zone        |
 |     Collect|  `//gm collect <amount>`     | Removes a given amount of gil from a targeted given player        |
 |     Icon|     `//gm icon <onlinestatusid>`   | Sets the displayed online status icon on the player         |
 |     GC|      `//gm gc <gcid>`  | Sets the grand company of the player          |
