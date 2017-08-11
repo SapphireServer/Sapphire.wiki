@@ -1,0 +1,1 @@
+This will eventually hold an elaborate documentation of our scripting system
