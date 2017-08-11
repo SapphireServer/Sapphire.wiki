@@ -9,7 +9,7 @@ This place will be used to document currently implemented //gm commands
 |     QuestCancel|  `//gm quest cancel <questid>` | Removes a quest from the currently active quests list |
 |     QuestIncomplete| `//gm quest incomplete <questid>` | Removes a quest from the list of complete quests |
 |     Speed| `//gm speed <value>` | Sets the current speed of the player |
-|     Gil|  `//gm gill <value>` | Sets the current amount of gil in possesion         |
+|     Gil|  `//gm gil <value>` | Sets the current amount of gil in possesion         |
 |     Lv|  `//gm level <level>` | Sets the current level of the player  |
 |     Hp|  `//gm hp <amount> `| Sets the current HP of the player   |
 |     Mp|  `//gm mp <amount>` | Sets the current MP of the player   |
