@@ -1,0 +1,1 @@
+This place will be used to document currently implemented //gm commands
