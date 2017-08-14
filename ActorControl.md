@@ -1,6 +1,6 @@
 GS ACTOR CONTROL
 ================
-```
+```cpp
 struct ActorControl142 {
    /* 0000 */ uint16_t category;
    /* 0002 */ uint16_t padding;
