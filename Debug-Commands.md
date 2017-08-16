@@ -22,7 +22,8 @@ This place will be used to document currently implemented @ Commands (Debug)
 
 | Name | Usage | Details |
 |---------|-------|---------|
-|     PlaceHolder|   `PlaceHodler `   | PlaceHolder  |
-
-
+|     Add EXP|   `@add exp <Amount>`   | Will add the entered EXP Amount  |
+|     Add Status Effect|   `@add status <StatusID> <Duration> <Param>`   | Will add the entered Status Effect  |
+|     Spawn BattleNpc|   `@add spawn <ModelID> <Name>`   | Will spawn the BattleNPC Entered  |
+|     Send OPCode|   `@add op <OpCode>`   | Will send the OpCode Entered  |
 
