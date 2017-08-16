@@ -1,4 +1,10 @@
-This place will be used to document currently implemented @ Commands (Debug)
+This place lists the Current Debug Commands (@ Commands)
+
+@<thing> Commands
+
+| Name | Usage | Details |
+|---------|-------|---------|
+|     Nudge|   `@nudge <Amount> {Up/Down}`   | Moves you Forward or Up/Down to the Amount you entered |
 
 @Set Commands
 
@@ -16,7 +22,7 @@ This place will be used to document currently implemented @ Commands (Debug)
 
 | Name | Usage | Details |
 |---------|-------|---------|
-|     PlaceHolder|   `PlaceHodler `   | PlaceHolder  |
+|     Get Pos|   `@get pos`   | Will get your Current Position |
 
 @Add Commands
 
