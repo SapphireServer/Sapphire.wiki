@@ -15,7 +15,7 @@ This place lists the Current Debug Commands (@ Commands)
 |     Set HP|   `@set hp <Amount>`   | Sets your HP to the amount you entered  |
 |     Unlock Aetheryte|   `@set unlockaetheryte`   | Unlocks All Aetheryte's  |
 |     Unlock Discovery Point|   `@set discovery <ZoneID> <DiscoverID>`   | Unlocks that discover point  |
-|     Reset Discovery Points|   `@set discovery_reset`   | Rests all Discover Points  |
+|     Reset Discovery Points|   `@set discovery_reset`   | Resets all Discover Points  |
 |     Change/Unlock Class/Job|   `@set classjob <Class/JobID>`   | Changes you Class/Job to what you entered And also unlocks it|
 
 @Get Commands
