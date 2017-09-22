@@ -24,6 +24,7 @@ The parameter `<player>` is to be replaced by either: nothing to target yourself
 |     Jump|  `//gm jump <player>`     | Teleports to a given player |
 |     Weather| `//gm weather <weatherid>`      | Sets the weather active in the current zone  |
 |     TeriInfo| `//gm teri_info`      | Gives general information about the current zone        |
+|     Teri| `//gm teri <ZoneID/Internal Name>`      | Teleports you to the ZoneID/Internal Name Entered        |
 |     Inspect | `//gm inspect <player>`   | Gives general information about a player        |
 |     Collect|  `//gm collect <amount> <player>`     | Removes a given amount of gil from a targeted given player        |
 |     Icon|     `//gm icon <onlinestatusid> <player>`   | Sets the displayed online status icon on the player         |
