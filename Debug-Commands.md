@@ -5,6 +5,7 @@ This place lists the Current Debug Commands (@ Commands)
 | Name | Usage | Details |
 |---------|-------|---------|
 |     Nudge|   `@nudge <Amount> {Up/Down}`   | Moves you Forward or Up/Down to the Amount you entered |
+|     Info|   `@info`   | Shows the Server Info |
 
 @Set Commands
 
