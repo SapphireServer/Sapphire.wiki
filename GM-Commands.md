@@ -23,6 +23,7 @@ The parameter `<player>` is to be replaced by either: nothing to target yourself
 |     Tribe| `//gm tribe <tribeid> <player>`  | Sets the current tribe of a player         |
 |     Item|  `//gm item <itemid> <player>`     | Adds an item into the inventory of a player         |
 |     Jump|  `//gm jump <player>`     | Teleports to a given player |
+|     Time|  `//gm time <amount>`     | Offsets the current Eorzea by the amount entered |
 |     Weather| `//gm weather <weatherid>`      | Sets the weather active in the current zone  |
 |     TeriInfo| `//gm teri_info`      | Gives general information about the current zone        |
 |     Teri| `//gm teri <ZoneID/Internal Name>`      | Teleports you to the ZoneID/Internal Name Entered        |
