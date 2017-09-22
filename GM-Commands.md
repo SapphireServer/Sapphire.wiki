@@ -17,6 +17,7 @@ The parameter `<player>` is to be replaced by either: nothing to target yourself
 |     Hp|  `//gm hp <amount> <player>`| Sets the current HP of the player   |
 |     Mp|  `//gm mp <amount> <player>` | Sets the current MP of the player   |
 |     Gp|  `//gm gp <amount> <player>` | Sets the current GP of the player   |
+|     EXP|  `//gm exp <amount> <player>` | Adds the Amount of EXP Entered to the player   |
 |     Sex| `//gm sex <male=0,female=1> <player>` | Sets the current gender of a player |
 |     Race| `//gm race <raceid> <player>`  | Sets the current race of a player   |
 |     Tribe| `//gm tribe <tribeid> <player>`  | Sets the current tribe of a player         |
