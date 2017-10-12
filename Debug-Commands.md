@@ -16,7 +16,7 @@ This place lists the Current Debug Commands (! Commands)
 |     Unlock Discovery Point|   `!set discovery <ZoneID> <DiscoverID>`   | Unlocks that discover point  |
 |     Reset Discovery Points|   `!set discovery_reset`   | Resets all Discover Points  |
 |     Change/Unlock Class/Job|   `!set classjob <Class/JobID>`   | Changes your Class/Job to what you entered And also unlocks it|
-|     Set Title|   `!set title <TitleID>`   | Sets your title to specified title ID. 0 to remove title.|
+|     Add Title|   `!add title <TitleID>`   | Add title from ID to list of available titles.|
 
 !Get Commands
 
