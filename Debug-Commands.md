@@ -6,6 +6,9 @@ This place lists the Current Debug Commands (! Commands)
 |---------|-------|---------|
 |     Nudge|   `!nudge <Amount> {Up/Down}`   | Moves you Forward or Up/Down to the Amount you entered |
 |     Info|   `!info`   | Shows the Server Info |
+|     Script Reload|   `!script_reload`   | Reload all server scripts |
+|     Unlock|   `!unlock`   | Empty Out State Flags |
+|     Help|   `!help`   | Shows registered commands for your level and what they do |
 
 !Set Commands
 
