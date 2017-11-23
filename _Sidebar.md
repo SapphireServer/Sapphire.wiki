@@ -10,7 +10,7 @@
 [Windows](Compilling-and-Running-Sapphire-(Windows))    
 
 **Developing**    
-[Actor Control](Actor-Control)    
+[Actor Control](ActorControl)    
 [Scripting](Scripting-Documentation)    
 
 **Administration**    
