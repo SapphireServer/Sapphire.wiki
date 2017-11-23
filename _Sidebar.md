@@ -7,7 +7,7 @@
 **Installing**    
 [Mac](MacOS-Installation)    
 [Linux](Linux-Installation)    
-[Windows](Compilling-and-Running-Sapphire-(Windows))    
+[Windows](Windows-Installation)    
 
 **Developing**    
 [Actor Control](ActorControl)    
