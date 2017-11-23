@@ -11,8 +11,8 @@
 
 **Developing**    
 [Actor Control](Actor-Control)    
+[Scripting](Scripting-Documentation)    
 
 **Administration**    
 [Debug Commands](Debug-Commands)    
 [GM Commands](GM-Commands)    
-[Scripting](Scripting-Documentation)    
