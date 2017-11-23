@@ -11,7 +11,7 @@
 
 ## What is Sapphire?
 
-Sapphire is a research implementation of the Final Fantasy XIV: Stormblood server. The purpose of Sapphire is to gain an understanding of how retail game servers work. The current focus is on understanding the network layer and how the server controls actors in the retail client.
+Sapphire is a research implementation of the Final Fantasy XIV Online server. The purpose of Sapphire is to gain an understanding of how retail game servers work. The current focus is on understanding the network layer and how the server controls actors in the retail client.
 
 
 ## Is it stable?
