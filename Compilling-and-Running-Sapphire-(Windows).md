@@ -1,36 +1,199 @@
 ## **MAKE SURE YOU HAVE THE DEPENDENCIES LISTED ON THE README FIRST**
 
-1. Clone the Sapphire project using Git, by doing `git clone https://github.com/SapphireMordred/Sapphire` on the folder you want Sappphire in. It'll already be cloned into a folder called `Sapphire`, so no need to make one. Alternatively, you can download a ZIP file of the master branch - **but this is not recommended.** You can learn how to use git [here](https://git-scm.com/documentation) (official git documentation) or [here](https://gist.github.com/blackfalcon/8428401) (guide written by a user).
+##Prerequisites
 
-2. You'll need CMake for the next step. Generally, Visual Studio comes with it built in and simply opening the project folder. However, since that wasn't working for me - I'm writing the "manual" way to do this. You can get CMake [here (32-bits)](https://cmake.org/files/v3.10/cmake-3.10.0-win32-x86.msi) or [here (64-bits)](https://cmake.org/files/v3.10/cmake-3.10.0-win64-x64.msi).
+- [Visual Studio 2017](https://www.visualstudio.com/downloads/)
+- [MySQL Server](https://dev.mysql.com/downloads/mysql/) 5.6 or later
+- [Boost](http://www.boost.org) version 1.63.0 MSVC 14.0
+- MySQL client (optional) ex: [HeidiSQL](https://www.heidisql.com/download.php)
+- [Git](https://git-scm.com/download/win) or a graphical Git client like [GitKracken](https://www.gitkraken.com)
 
-3. **(IF YOU'RE USING VS2017 YOU CAN GO TO STEP 4 INSTEAD) If you simply followed the CMake setup, you should have it on your PATH environment variables. That simply means that you don't have to navigate to the CMake folder to use it. Open a commandline, and simply type `cmake -DCMAKE_BUILD_TYPE="Debug" && cmake --build .` - And that should build a Visual Studio solution to *actually* compile the server. To do this using the Visual Studio CMake, however, you should do it like so:
 
-4. **(ALTERNATE STEP TO 3)** Open the project via `File` > `Open` > `Folder` and wait, till CMake automatically finishes cache generation. Right click any CMakeLists.txt and select build to build a application. To configure debug startup parameters, select `Debug and Launch settings`, the application you want to set up parameters for, and add a `args` json array containing your launch parameters in `configurations`. If Visual Studio fails to generate a CMake Cache or does not show options to build, make sure that the newest version of it is installed and all environment variables are set correctly. Keep in mind that generating a cache can take a while on some machines.
+##Obtaining the source
+#### Git command line
 
-The solution `Sapphire.sln` is generated in the main Sapphire folder.
+1. Open git bash and navigate to a directory of choice
 
-5. Now, you can simply double click the `Sapphire.sln` file, or, on Visual Studio (2017), `File` > `Open` > `Project/Solution` (Or press `CTRL+SHIFT+O`)
+2. Clone the Sapphire source, including submodules
+   ```sh
+   git clone --recursive https://github.com/SapphireMordred/Sapphire.git
+   ```
+   2a. To update the main Sapphire  source, open a git bash shell from inside the Sapphire source directory and run the following
 
-6. To build the project, simply go to `Build` > `Build Solution`, or press `CTRL+SHIFT+B`. Now, the project is compiled and almost ready for use.
+   ```sh
+   git pull
+   git submodule update --init --recursive
+   ```
+   ![Git commands for Sapphire](https://i.imgur.com/f9VQvHz.png)
 
-7. Now you will need to configure your MySQL server and import the files provided inside the `sql` folder. There's two ways of doing this: You can use git bash and use the `sql_import.sh` file, and for that you might need to edit it to insert the correct password. Unless, you set no password when setting MySQL up. If so, simply running it should import the needed SQL files. The other way, is using HeidiSQL (which you can download [here](https://www.heidisql.com/download.php)) and, simply connecting to your MySQL server with your username and password, and mass importing the files located inside the `sql`folder.
+3. Clone the Sapphire Launcher source
 
-8. Now you should simply set-up the `xml`files inside the `bin/config` folder. Especifically, `settings_lobby.xml`, `settings_rest.xml`, `settings_zone.xml`.
+  ```sh
+  git clone https://github.com/SapphireMordred/SapphireLauncher.git
+  ```
+  ![Sapphire launcher](https://i.imgur.com/GidIjeM.png)
 
-The parts you'll need to edit are the `DataPath` and `MySql` tags, to point it towards your game files on all three files, and your user/password and database for Sapphire on the MySQL server. For example, that path on my computer is like this: `E:\\SquareEnix\\FINAL FANTASY XIV - A Realm Reborn\\game\\sqpack\\ffxiv` - **You do need the double dashes to make it function properly.**
 
-The next one, is the `MySQL` tags. By default, they'll look like this, more or less -
-```xml
-<Mysql>
- <Host>127.0.0.1</Host>
- <Port>3306</Port>
- <Username>root</Username>
- <Pass></Pass>
- <Database>sapphire</Database>
-</Mysql>
-```
+#### Visual Git client (using GitKracken as example)
 
-If you haven't added a password to your MySQL setup and simply made a database called `sapphire`, the default should be good to go. However, if you did add a password, you simply need to put it between the `Pass` tags. So, for example: `<Pass>password</Pass>`. The other thing to take note of, is the `Database` tag. If it's named anything else, you simply need to edit `sapphire` to the name of your database on all three files.
+1. Open GitKracken, and select to clone new repository from https://github.com/SapphireMordred/Sapphire.git and choose a folder to save the files. 
+   ![GitKracken1](https://i.imgur.com/ook3SMi.png)
 
-9. Now, that's basically it. You simply need to run the `server_lobby.exe`, `server_rest.exe` and `server_rest.exe` and the server should simply start up. You can read about GM commands and Sapphire's debug commands over here on the wiki. You'll also need a launcher to connect to the server, which we provide one, [here](https://github.com/SapphireMordred/SapphireLauncher). Compilling it is simple, but there's still a small guide on the README.
+2. Choose "yes" to initialize submodules.
+
+   2a. To update the source, you can visually click on a newer commit or use the git pull button. To update the submodules, right click on the submodule and choose the "update" option.
+
+   ![GitKracken2](https://i.imgur.com/zjNmCT6.png)
+
+3. Clone the Sapphire Launcher repository from https://github.com/SapphireMordred/SapphireLauncher.git
+
+##Setting up your development environment
+
+#### Installing Visual Studio 2017 with C++ and C# support
+
+1. Download the Visual Studio 2017 installer and open it. (The community edition is fine!)
+   ![VS2017 download](https://i.imgur.com/ES38HzD.png)
+2. Run the installer selecting the .Net Desktop development and Desktop development with C++ options.
+   ![VS2017 Install 1](https://i.imgur.com/MPxTVnW.png)
+3. Switch to Individual components. You'll need to also select NuGet for installation. Select any additional features as needed. You can always add them later.
+   ![VS2017 Install 2](https://i.imgur.com/RzKVFe7.png)
+4. Wait for the installation to complete. You will be prompted to restart your computer.
+
+#### Install the Boost C++ library and compilers
+
+1. Download [Boost for Windows](https://dl.bintray.com/boostorg/release/1.63.0/binaries/boost_1_63_0-msvc-14.0-32.exe). 
+   Note: Sapphire on Windows requires Boost 1.63.0 at this time
+   Note 2: Compiling on Windows requires the MSVC 14.0 binaries.
+   Note 3: 32 bit is recommended at this time.
+
+2. Install Boost. This step may take a while as there are many files.
+
+3. Add Boost to your Windows Environment Variables. 
+
+   You can access this from the System Control Panel, and then clicking on Advanced System Settings.
+   ![CP](https://i.imgur.com/i4pS75r.png)
+
+   Then add the entries for Boost. You may need to restart your computer for this to take effect.
+   ![Env Vars](https://i.imgur.com/fBkZn7g.png)
+
+   #### (Optional: Install CMake)
+
+   1. TODO
+
+   #### Install MySQL Server
+
+   1. [Download MySQL Community Server 5.7](https://dev.mysql.com/downloads/mysql/) or later.
+
+      1a. You can use premade setups like those found in WAMP, XAMPP, or others.
+
+   2. Install MySQL Server and make note of the password you set. 
+
+      2a. You can set up additional users later.
+
+   ​
+
+
+##Building the Server
+
+1. Open Visual Studio 2017
+
+2. Using the "Open Folder" file option, browse to the Sapphire source code folder. The project should open and CMake may begin generating a cache automatically. 
+
+   2a. If you're using external CMake, open the generated SLN file instead.
+
+3. If a CMake cache was not generated, open the CMakeSettings.json file in Visual Studio.
+
+4. Edit the cmake generator fields from `Visual Studio 14 2015` to `Visual Studio 15 2017` and save the file. CMake will start generating a cache. This may take a few minutes depending on your computer.
+   ![cmakesettings](https://i.imgur.com/ZF2ruPN.png)
+
+   4a. You can regenerate the CMake cache from the CMake menu or by right-clicking the CMakeLists.txt file.
+
+5. Build the solution. Depending on how your Visual Studio is configured, you can build by:
+   `CMake` menu > `Build All`
+   `Build` menu > `Build All`
+   Right-click the CMakeLists.txt file and select `Build`
+
+6. Files will be generated in the `Sapphire source folder`\bin
+
+## Building the Launcher
+
+1. Open the `Sapphire Launcher` source folder.
+2. Open the `SapphireBootWPF.sln` solution file. It should open Visual Studio 2017.
+3. Right-click the Solution and select `Restore NuGet Packages`. 
+   ![Launcher Restore NuGet](https://i.imgur.com/riyn8FJ.png)
+4. Set your build target. The defaults are `Debug` and `Win32` 
+5. Build the launcher.
+6. You can find the launcher executable files in `Sapphire launcher`\bin\[`x86`/`x64`]\\[`Debug`/`Release`] accordingly. 
+
+##Configuration
+
+#### Configuring Sapphire Servers
+
+1. Open the `Sapphire source`\bin\config folder. 
+2. Open each server's settings.xml file.
+3. Adjust the **ListenIp**, **ZoneIp**, and **RestHost**  IP addresses if needed. For a local server for testing, keep these as `127.0.0.1`
+4. Adjust the **DataPath** to your FFXIV installation's game\sqpack\ffxiv folder. Double backslashes are required. This will need to be adjusted to `C:\\Program Files (x86)\\SquareEnix\\FINAL FANTASY XIV - A Realm Reborn\\game\\sqpack\\ffxiv` if you have installed FFXIV to its default location.
+5. Adjust the MySQL settings to match your MySQL server. 
+   **Host** - the IP of the machine your MySQL server is running on. Default: `127.0.0.1`
+   **Port** - the port that the MySQL server can be accessed on. Default: `3306`
+   **Username** - the username for your MySQL server. Default: `root`
+   **Pass** - the password for your MySQL server. Use the password you set during MySQL Server installation. If you used a pre-packaged MySQL server, the default root password may be blank or vary.
+   **Database** - the database name for your Sapphire server. Default: `sapphire`
+6. Each configuration file also has server-specific parameters. Do not adjust these unless you are familiar with them.
+
+#### Import the MySQL database (using git bash)
+
+1. Go to the `Sapphire source`\sql folder.
+   1. Edit `import.sh` to match your environment. These settings will assume you are running all servers on the same computer you're currently using. The command paths may need to be adjusted to your environment.
+      IMPORT_PATH="`full path to your Sapphire source folder\\sql.`"
+      **Note**: This path needs to use double forward slashes.
+      **Ex**: `C://Users//[your username here]//Documents//Sapphire//sql//`
+      USER=`your MySQL username`
+      PASS=`your MySQL password (can be blank)`
+      DBNAME=`your Sapphire database name`
+   2. Run the `import.sh` file.
+
+#### Import the MySQL database using a graphical program (like HeidiSQL)
+
+1. Download [HeidiSQL](https://www.heidisql.com/download.php). You can install it or use the Portable installation.
+2. Run HeidiSQL and add a new server session. Adjust the settings to match your MySQL server. Then click Open.
+   **Hostname / IP** - the hostname or IP of your server default: `127.0.0.1`
+   **User** - the username for your MySQL server. Default: `root`
+   **Password** - the password for your MySQL server. Use the password you set during MySQL Server installation. If you used a pre-packaged MySQL server, the default root password may be blank or vary.
+   **Port** - the port that the MySQL server can be accessed on. Default: `3306`
+3. Create a new database named `sapphire`. The default options are fine.
+   Note: If you want to name your database something else, adjust the other config above.
+   ![new db](https://i.imgur.com/Hh3wCkK.png)
+4. Select the `sapphire` database so it is highlighted. Then go to `File` > `Run SQL File`
+   ![run sql 1](https://i.imgur.com/j1OnP4U.png)
+5. Navigate to your `Sapphire source`\sql folder and select all of the files. HeidiSQL will then run each file on the `sapphire` database.
+   ![run sql 2](https://i.imgur.com/hvAKK9V.png)
+6. Refresh HeidiSQL to verify the import was successful. You may need to run the update.sql file again if it contains any data.
+   ![db import](https://i.imgur.com/ad1YLXe.png)
+
+##Running the server
+
+1. Start your MySQL server if it is not running.
+2. Start server_lobby.exe
+   Note: You may be prompted by Windows Firewall to allow access.
+3. Start server_rest.exe
+   Note: You may be prompted by Windows Firewall to allow access.
+   Note 2: The REST server requires Port 80 to function. Ensure no other programs are using this port like Skype, Apache/httpd, etc.
+4. Start server_zone.exe
+   Note: You may be prompted by Windows Firewall to allow access.
+   Note 2: It is alright if the Zone server cannot find objects. They may not be fully implemented.
+
+##Connecting to a server
+
+1. Open the Sapphire Launcher
+   ![launcher 1](https://i.imgur.com/ustDL9W.png)
+2. Click on the gear in the top right to enter the Launcher settings
+   ![launcher 2](https://i.imgur.com/8KNAphi.png)
+3. Enter the URL to connect to your REST server. Default: `http://localhost/login.html`
+   Note: Press `Check availability` to confirm your URL works.
+4. Navigate to your FFXIV installation and select the ffxiv.exe for DirectX9 mode or ffxiv_dx11.exe for DirectX11 mode.
+   Note: the default path is `C:\Program Files (x86)\SquareEnix\FINAL FANTASY XIV - A Realm Reborn\game`
+5. Select your Expansion level and Language.
+6. You should be greeted by the Sapphire Login screen.
+   ![launcher login](https://i.imgur.com/tjpZYZS.png)
+7. Create an account if needed and login.
