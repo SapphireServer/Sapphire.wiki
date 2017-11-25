@@ -1,45 +1,75 @@
 ## Installing Sapphire on Linux
 
-This document expects you to have a development environment for Linux setup. If that's not the case, you can get the basics with one of the following.
+This document expects you to have a development environment for Linux setup.
 
-CentOS/RHEL/Fedora
+1. [Setup](#setup)
+2. [Download](#download)
+3. [Build](#build)
+4. [Configure](#configure)
+
+
+## Setup
+
+You will need to install build and runtime dependencies before compiling, please see below for your specific distribution.
+
+- [CentOS/RHEL/Fedora](#centosrhelfedora)
+- [Debian/Ubuntu](#debianubuntu)
+- [Archlinux](#archlinux)
+
+
+### CentOS/RHEL/Fedora
+
+If you don't already have a development environment setup, run the following:
 ```shell
 yum groupinstall -y development
 ```
 
-Debian/Ubuntu
-```shell
-apt install -y build-essential
-```
-Archlinux
-```shell
-pacman -Sy --needed base-devel
-```
-
-### Setup Dependencies
-
-CentOS/RHEL/Fedora
+Install development headers and tools:
 ```shell
 yum install -y boost-devel cmake git libmysqlclient-devel zlib-devel
 ```
 
-Debian/Ubuntu
+After installing all dependencies, you can proceed to [download](#download), [build](#build), and [configure](#configure).
+
+
+### Debian/Ubuntu
+
+If you don't already have a development environment setup, run the following:
+```shell
+apt install -y build-essential
+```
+
+Install development headers and tools:
 ```shell
 apt install cmake git libboost-dev libmysqlclient-dev zlib1g-dev
 ```
 
-Archlinux
+After installing all dependencies, you can proceed to [download](#download), [build](#build), and [configure](#configure).
+
+
+### Archlinux
+
+If you don't already have a development environment setup, run the following:
+```shell
+pacman -Sy --needed base-devel
+```
+
+Install development headers and tools:
 ```shell
 pacman -Sy boost-libs cmake git libmariadbclient
 ```
 
-### Clone the Source
+After installing all dependencies, you can proceed to [download](#download), [build](#build), and [configure](#configure).
+
+
+## Download
 
 ```shell
 git clone --recursive https://github.com/SapphireMordred/Sapphire.git sapphire
 ```
 
-### Compile
+
+## Build
 
 ```shell
 mkdir build && cd build
@@ -47,6 +77,7 @@ cmake ..
 make -j 4
 ```
 
-### Configure
+
+## Configure
 
 The build will output the binaries into `bin/` in the top level folder, along with a subdirectory for config files. You will need the game data files plus a running MySQL DB to point the binaries at. You can then run the servers as normal processes.
