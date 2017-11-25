@@ -5,8 +5,8 @@
 [Installation](Building)     
 
 **Installing**    
-[Mac](MacOS-Installation)    
 [Linux](Linux-Installation)    
+[Mac](MacOS-Installation)    
 [Windows](Windows-Installation)    
 
 **Developing**    
