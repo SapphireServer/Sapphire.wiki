@@ -11,7 +11,7 @@
 
 **Developing**    
 [Actor Control](ActorControl)    
-[Scripting](Scripting-Documentation)    
+[Scripting](Scripting)    
 
 **Administration**    
 [Debug Commands](Debug-Commands)    
