@@ -35,3 +35,11 @@ This place lists the Current Debug Commands (! Commands)
 |     Spawn BattleNpc|   `!add spawn <ModelID> <Name>`   | Will spawn the BattleNPC Entered  |
 |     Send OPCode|   `!add op <OpCode>`   | Will send the OpCode Entered  |
 
+!script Commands
+
+| Name | Usage | Details |
+|------|-------|---------|
+| `unload` | `!script unload <name>` | Unloads a currently loaded script via its set name |
+| `find` or `f` | `!script find <name>` | Searches loaded scripts names for the search term - case sensitive |
+| `load` or `l` | `!script load <path>` | Loads the specified script from the supplied path |
+| `queuereload` or `qrl` | `!script find queuereload <name>` | Queues a script to be reloaded on the next server tick |
