@@ -10,7 +10,7 @@ Sapphire uses C++ for scripts, this means that most internal functionality can b
 
 ### Implementation
 
-All scripts must publicly derive from the types listed above. For example, the base definition of a custom `EventScript` would be:
+All scripts must publicly derive from the types listed above. For example, the base definition of a custom `EventScript` could be:
 
     class ManFst002 : public EventScript
     {
@@ -25,7 +25,7 @@ All scripts must publicly derive from the types listed above. For example, the b
        // onTalk, onEnterZone, etc...
     }
 
-It's important to make sure that the naming is consistent in order for scripts to be reloaded properly.
+It's essential that the file name matches the class name exactly, failing to do so will prevent scripts from building.
 
 The downstream class constructors follow the format of `{Type}Script( "{ClassName}", {Id} )` where `ClassName` is whatever the class/file is called and `Id` is whatever the script should be associated with. For example, `ActionScript( "ActionSprint3", 3 )` would associate the script with the action `Sprint` which has an internal id of `3`.
 
