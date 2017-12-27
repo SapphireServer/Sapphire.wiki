@@ -25,8 +25,6 @@ All scripts must publicly derive from the types listed above. For example, the b
        // onTalk, onEnterZone, etc...
     }
 
-    EXPORT_SCRIPTOBJECT( ManFst002 )
-
 It's important to make sure that the naming is consistent in order for scripts to be reloaded properly.
 
 The downstream class constructors follow the format of `{Type}Script( "{ClassName}", {Id} )` where `ClassName` is whatever the class/file is called and `Id` is whatever the script should be associated with. For example, `ActionScript( "ActionSprint3", 3 )` would associate the script with the action `Sprint` which has an internal id of `3`.
