@@ -9,6 +9,7 @@ This place lists the Current Debug Commands (! Commands)
 |     Script Reload|   `!script_reload`   | Reload all server scripts |
 |     Unlock|   `!unlock`   | Empty Out State Flags |
 |     Help|   `!help`   | Shows registered commands for your level and what they do |
+| Inject| `!inject` | Injects a premade packet to the calling character |
 
 !Set Commands
 
