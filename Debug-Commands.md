@@ -16,7 +16,6 @@ This place lists the Current Debug Commands (! Commands)
 | Name | Usage | Details |
 |---------|-------|---------|
 |     Set Pos|   `!set pos <x> <y> <z>`   | Sets your position on the Zone  |
-|     Unlock Aetheryte|   `!set unlockaetheryte`   | Unlocks All Aetheryte's  |
 |     Unlock Discovery Point|   `!set discovery <ZoneID> <DiscoverID>`   | Unlocks that discover point  |
 |     Reset Discovery Points|   `!set discovery_reset`   | Resets all Discover Points  |
 |     Change/Unlock Class/Job|   `!set classjob <Class/JobID>`   | Changes your Class/Job to what you entered And also unlocks it|
