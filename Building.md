@@ -23,7 +23,7 @@ After a git clone, cd into the repository and initialise the library submodules.
 
 ### Install Dependencies
 
-Sapphire requires CMake and a C++ compiler to build. The specifics are best left for the OS documentation in the side bar to the right. You will also need a copy of the Boost, ChaiScript, MySQL, and zlib libraries plus the Sapphire bundled libraries. Except for Boost, all of these can be found in the git submodule. If you used the tarball for whatever reason, you'll need to download them separately into `src/libraries`.
+Sapphire requires CMake and a C++ compiler to build. The specifics are best left for the OS documentation in the side bar to the right. You will also need a copy of the Boost, MySQL, and zlib libraries plus the Sapphire bundled libraries. Except for Boost, all of these can be found in the git submodule. If you used the tarball for whatever reason, you'll need to download them separately into `src/libraries`.
 
 
 ### Compile Project
