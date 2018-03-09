@@ -156,7 +156,7 @@ Using [GitKracken](https://www.gitkraken.com) as example:
 1. Open the `Sapphire source`\bin\config folder. 
 2. Open each server's settings.xml file.
 3. Adjust the **ListenIp**, **ZoneIp**, and **RestHost**  IP addresses if needed. For a local server for testing, keep these as `127.0.0.1`
-4. Adjust the **DataPath** to your FFXIV installation's game\sqpack\ffxiv folder. Double backslashes are required. This will need to be adjusted to `C:\\Program Files (x86)\\SquareEnix\\FINAL FANTASY XIV - A Realm Reborn\\game\\sqpack\\ffxiv` if you have installed FFXIV to its default location.
+4. Adjust the **DataPath** to your FFXIV installation's game\sqpack\folder. Double backslashes are required. This will need to be adjusted to `C:\\Program Files (x86)\\SquareEnix\\FINAL FANTASY XIV - A Realm Reborn\\game\\sqpack\\` if you have installed FFXIV to its default location.
 5. Adjust the MySQL settings to match your MySQL server. 
    **Host** - the IP of the machine your MySQL server is running on. Default: `127.0.0.1`
    **Port** - the port that the MySQL server can be accessed on. Default: `3306`
