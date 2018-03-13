@@ -25,6 +25,8 @@
 - MySQL client (optional) ex: [HeidiSQL](https://www.heidisql.com/download.php)
 - [Git](https://git-scm.com/download/win) or a graphical Git client like [GitKracken](https://www.gitkraken.com)
 
+Installation of these will be explained later in the guide.
+
 
 ### Obtaining the Source
 #### Git command line
