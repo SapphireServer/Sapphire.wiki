@@ -207,12 +207,11 @@ Using a graphical MySQL client such as HeidiSQL:
 1. Start your MySQL server if it is not running.
 2. Start sapphire_lobby.exe
    Note: You may be prompted by Windows Firewall to allow access.
-3. Start sapphire_rest.exe
+3. Start sapphire_api.exe
    Note: You may be prompted by Windows Firewall to allow access.
    Note 2: The REST server requires Port 80 to function. Ensure no other programs are using this port like Skype, Apache/httpd, etc.
 4. Start sapphire_zone.exe
    Note: You may be prompted by Windows Firewall to allow access.
-   Note 2: It is alright if the Zone server cannot find objects. They may not be fully implemented.
 
 ### Connecting to a Server
 
