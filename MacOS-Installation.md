@@ -5,7 +5,7 @@ You will need a development environment and at least OS X El Capitan (macOS High
 ### Setup Dependencies
 
 ```shell
-brew install boost cmake git mysql zlib
+brew install boost@1.60 cmake git mysql zlib
 ```
 
 ### Clone the Source
@@ -20,7 +20,7 @@ git submodule init
 
 ```shell
 mkdir build && cd build
-cmake .. -DCMAKE_CXX_COMPILER=/usr/bin/clang++
+cmake .. -DCMAKE_CXX_COMPILER=/usr/bin/clang++ -DBOOST_ROOT=/usr/local/Cellar/boost@1.60/1.60.0
 make -j 4
 ```
 
