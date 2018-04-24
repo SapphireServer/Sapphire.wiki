@@ -8,7 +8,7 @@
 OS specific guides:
 - [Linux](Linux-Installation)
 - [Mac](MacOS-Installation)
-- [Windows](Compilling-and-Running-Sapphire-(Windows))
+- [Windows](Windows-Installation)
 
 ### Download Source
 
