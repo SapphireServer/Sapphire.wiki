@@ -20,7 +20,7 @@
 
 ### Windows Linux Subsystem
 
-If you're not sure what this is, you can skip this section and continue onto the general Windows installation guide, otherwise keep reading.
+If you're not sure what this is, you can [skip this section](#prerequisites) and continue onto the general Windows installation guide, otherwise keep reading.
 
 Sapphire will also operate correctly (save for unforeseen issues) within the Windows Linux Subsystem (WSL) and is actively tested in this environment. While setup will not covered in this guide, please note that it does work and you may prefer to use this environment for development over the standard Windows development environment.
 
