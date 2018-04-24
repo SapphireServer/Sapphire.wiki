@@ -2,20 +2,29 @@
 
 **MAKE SURE YOU HAVE THE DEPENDENCIES LISTED ON THE README FIRST**
 
-1. [Prerequisites](#prerequisites)
-2. [Obtaining the Source](#obtaining-the-source)
+1. [Windows Linux Subsystem](#windows-linux-subsystem)
+2. [Prerequisites](#prerequisites)
+3. [Obtaining the Source](#obtaining-the-source)
    - [Git Command Line](#git-command-line)
    - [Visual Git client](#visual-git-client)
-3. [Setup Development Environment](#setup-development-environment)
-4. [Build the Project](#build-the-project)
-5. [Build the Launcher](#build-the-launcher)
-6. [Configuration](#configuration)
+4. [Setup Development Environment](#setup-development-environment)
+5. [Build the Project](#build-the-project)
+6. [Build the Launcher](#build-the-launcher)
+7. [Configuration](#configuration)
    1. [Configure Sapphire Servers](#configure-sapphire-servers)
    2. [Import the Database](#import-the-database)
       - [Bash CLI](#bash-cli)
       - [GUI Client](#gui-client)
-7. [Running the Server](#running-the-server)
+8. [Running the Server](#running-the-server)
    - [Connecting to a Server](#connecting-to-a-server)
+
+### Windows Linux Subsystem
+
+If you're not sure what this is, you can skip this section and continue onto the general Windows installation guide, otherwise keep reading.
+
+Sapphire will also operate correctly (save for unforeseen issues) within the Windows Linux Subsystem (WSL) and is actively tested in this environment. While setup will not covered in this guide, please note that it does work and you may prefer to use this environment for development over the standard Windows development environment.
+
+As a note for people using the Ubuntu WSL environment, Boost 1.63 is not in the standard repo on Ubuntu 14.04 LTSB and you need to either build it yourself, use a backports ppa or change your release stream from LTSB and update your Ubuntu install to a more recent version for easy access to prebuilt boost libraries of more recent Boost versions.
 
 ### Prerequisites
 
@@ -85,10 +94,10 @@ Using [GitKracken](https://www.gitkraken.com) as example:
 
 #### Install the Boost C++ library and compilers
 
-1. Download [Boost for Windows](https://dl.bintray.com/boostorg/release/1.63.0/binaries/boost_1_63_0-msvc-14.0-32.exe). 
-   Note: Sapphire on Windows requires Boost 1.63.0 at this time
-   Note 2: Compiling on Windows requires the MSVC 14.0 binaries.
-   Note 3: 32 bit is recommended at this time.
+1. Download [Boost for Windows](https://dl.bintray.com/boostorg/release/1.63.0/binaries/boost_1_63_0-msvc-14.0-32.exe).
+    1. Sapphire on Windows requires Boost 1.63.0 at this time
+    2. Compiling on Windows requires the MSVC 14.0 binaries.
+    3. 32 bit is recommended at this time as the included zlib/libmysql only supports 32bit builds of Sapphire.
 
 2. Install Boost. This step may take a while as there are many files.
 
