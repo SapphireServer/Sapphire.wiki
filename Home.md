@@ -33,7 +33,7 @@ Yes, you can run Sapphire locally or on a hosted server, however be aware of the
 
 Sapphire must be compiled from source code. If you are not familiar with C++ project compilation, it is recommended you do not attempt this without studying up on software development. Sapphire is a complex project with non-trivial 3rd party dependencies that require a basic understanding of the software build process. You should understand package management and how to setup a development environment, plus version control systems (specifically, [git](https://git-scm.com)) before proceeding.
 
-If you are comfortable setting up a development environment and building a project, please see [Installation](Building) in the sidebar to the right. This is not particularly user friendly but as Sapphire is not currently ready for public user, the focus is on further development.
+If you are comfortable setting up a development environment and building a project, please see [Installation](Building) in the sidebar to the right. They are not particularly user friendly as Sapphire is not currently ready for public use.
 
 
 ## How can I contribute?
