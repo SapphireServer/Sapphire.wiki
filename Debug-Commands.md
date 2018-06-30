@@ -4,36 +4,53 @@ This place lists the Current Debug Commands (! Commands)
 
 | Name | Usage | Details |
 |---------|-------|---------|
-|     Nudge|   `!nudge <Amount> {Up/Down}`   | Moves you Forward or Up/Down to the Amount you entered |
-|     Info|   `!info`   | Shows the Server Info |
-|     Script Reload|   `!script_reload`   | Reload all server scripts |
-|     Unlock|   `!unlock`   | Empty Out State Flags |
-|     Help|   `!help`   | Shows registered commands for your level and what they do |
-| Inject| `!inject` | Injects a premade packet to the calling character |
+| `nudge` |   `!nudge <Amount> {Up/Down}`   | Moves you forward or Up/Down by the amount entered |
+| `info` |   `!info`   | Shows the Server Infos |
+| `script_reload` |   `!script_reload`   | Reloads all server scripts |
+| `unlock` |   `!unlock`   | Empties out State Flags |
+| `help` |   `!help`   | Shows registered commands for your GM Level and what they do |
+| `inject` | `!inject` | Injects a premade packet to the calling character |
 
 !Set Commands
 
 | Name | Usage | Details |
 |---------|-------|---------|
-|     Set Pos|   `!set pos <x> <y> <z>`   | Sets your position on the Zone  |
-|     Unlock Discovery Point|   `!set discovery <ZoneID> <DiscoverID>`   | Unlocks that discover point  |
-|     Reset Discovery Points|   `!set discovery_reset`   | Resets all Discover Points  |
-|     Change/Unlock Class/Job|   `!set classjob <Class/JobID>`   | Changes your Class/Job to what you entered And also unlocks it|
-|     Add Title|   `!add title <TitleID>`   | Add title from ID to list of available titles.|
+| `pos` |   `!set pos <x> <y> <z>`   | Sets your position within the current Zone  |
+| `discovery` |   `!set discovery <ZoneID> <DiscoverID>`   | Unlocks the discovery point entered |
+| `discovery_reset` |   `!set discovery_reset`   | Resets all Discover Points |
+| `classjob` |   `!set classjob <Class/JobID>`   | Changes your Class/Job to the entered one and unlocks it|
+| `tele` |   `!set tele <AetheryteID>`   | Instantly teleports to the Aetheryte ID entered|
+| `cfpenalty` |   `!set cfpenalty <time>`   | Sets a Duty Finder penalty (in minutes)|
+| `mount` |   `!set mount <MountID>`   | Rides the Mount entered|
+
 
 !Get Commands
 
 | Name | Usage | Details |
 |---------|-------|---------|
-|     Get Pos|   `!get pos`   | Will get your Current Position |
+| `pos` |   `!get pos`   | Shows your current position, MapID and ZoneID |
 
 !Add Commands
 
 | Name | Usage | Details |
 |---------|-------|---------|
-|     Add Status Effect|   `!add status <StatusID> <Duration> <Param>`   | Will add the entered Status Effect  |
-|     Spawn BattleNpc|   `!add spawn <ModelID> <Name>`   | Will spawn the BattleNPC Entered  |
-|     Send OPCode|   `!add op <OpCode>`   | Will send the OpCode Entered  |
+| `status` |   `!add status <StatusID> <Duration> <Param>`   | Inflicts the entered Status Effect to the calling character |
+| `title` |   `!add title <TitleID>`   | Adds the entered Title to the list of available Titles|
+| `op` |   `!add op <OpCode>`   | Sends the OpCode entered  |
+
+!instance Commands
+
+| Name | Usage | Details |
+|------|-------|---------|
+| `create` or `cr` | `!instance cr <InstanceContentID>` | Creates an instance for the InstanceContent entered and gives you its ID |
+| `bind` | `!instance bind <InstanceID>` | Binds player to the Instance entered |
+| `unbind` | `!instance unbind <InstanceID>` | Unbinds player from the Instance entered |
+| `createzone` or `crz` | `!instance crz <ZoneID>` | Creates an instance for the Zone entered and gives you its ID|
+| `set` | `!instance set <index> <value>` | Alters the director vars of the instance |
+| `objflag` | `!instance objflag <Eobj Name> <state1> <state2>` | Alters the eobj entered|
+| `bgm` | `!instance bgm <BGMID>` | Changes the current background music to the one entered|
+| `return` or `ret` | `!instance ret` | Exits the current instance|
+| `remove` or `rm` | `!instance rm <InstanceID>` | Deletes the Instance entered|
 
 !script Commands
 
