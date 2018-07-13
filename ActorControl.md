@@ -14,7 +14,7 @@ struct ActorControl142 {
 ```
 
 
-Type Research (@add actrl opcode 0 0 0 0 0 0 playerId)
+Type Research (!add actrl opcode 0 0 0 0 0 0 playerId)
 -------------
 
 |                       |               |           |           |            |        |          |                                                                                 |
