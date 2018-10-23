@@ -107,9 +107,9 @@ Using [GitKracken](https://www.gitkraken.com) as example:
 
    ![CP](https://i.imgur.com/i4pS75r.png)
 
-   Then add the entries for Boost. You may need to restart your computer for this to take effect.
+   Then add the entries for Boost.
 
-   ![Env Vars](https://i.imgur.com/fBkZn7g.png)
+   ![Env Vars](https://i.imgur.com/Vq7CNmW.png)
 
    #### (Optional: Install CMake)
 
