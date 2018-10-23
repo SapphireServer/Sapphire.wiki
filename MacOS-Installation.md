@@ -5,7 +5,7 @@ You will need a development environment and at least OS X El Capitan (macOS High
 ### Setup Dependencies
 
 ```shell
-brew install boost@1.60 cmake git mysql zlib
+brew install boost@1.65 cmake git mysql zlib
 ```
 
 ### Clone the Source
