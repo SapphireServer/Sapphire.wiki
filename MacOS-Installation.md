@@ -20,7 +20,7 @@ git submodule init
 
 ```shell
 mkdir build && cd build
-cmake .. -DCMAKE_CXX_COMPILER=/usr/bin/clang++ -DBOOST_ROOT=/usr/local/Cellar/boost@1.60/1.60.0
+cmake .. -DCMAKE_CXX_COMPILER=/usr/bin/clang++ -DBOOST_ROOT=/usr/local/Cellar/boost@1.65/1.65.0
 make -j 4
 ```
 
