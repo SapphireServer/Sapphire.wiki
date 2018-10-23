@@ -30,7 +30,7 @@ As a note for people using the Ubuntu WSL environment, Boost 1.63 is not in the 
 
 - [Visual Studio 2017](https://www.visualstudio.com/downloads/)
 - [MySQL Server](https://dev.mysql.com/downloads/mysql/) 5.6 or later
-- [Boost](http://www.boost.org) version 1.63.0 MSVC 14.0
+- [Boost](http://www.boost.org) version 1.65.0 MSVC 14.1
 - MySQL client (optional) ex: [HeidiSQL](https://www.heidisql.com/download.php)
 - [Git](https://git-scm.com/download/win) or a graphical Git client like [GitKracken](https://www.gitkraken.com)
 
@@ -94,9 +94,9 @@ Using [GitKracken](https://www.gitkraken.com) as example:
 
 #### Install the Boost C++ library and compilers
 
-1. Download [Boost for Windows](https://dl.bintray.com/boostorg/release/1.63.0/binaries/boost_1_63_0-msvc-14.0-32.exe).
-    1. Sapphire on Windows requires Boost 1.63.0 at this time
-    2. Compiling on Windows requires the MSVC 14.0 binaries.
+1. Download [Boost for Windows](https://dl.bintray.com/boostorg/release/1.65.0/binaries/boost_1_65_0-msvc-14.0-32.exe).
+    1. Sapphire on Windows requires Boost 1.65.0 at this time
+    2. Compiling on Windows requires the MSVC 14.1 binaries.
     3. 32 bit is recommended at this time as the included zlib/libmysql only supports 32bit builds of Sapphire.
 
 2. Install Boost. This step may take a while as there are many files.
