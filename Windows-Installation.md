@@ -24,13 +24,10 @@ If you're not sure what this is, you can [skip this section](#prerequisites) and
 
 Sapphire will also operate correctly (save for unforeseen issues) within the Windows Linux Subsystem (WSL) and is actively tested in this environment. While setup will not covered in this guide, please note that it does work and you may prefer to use this environment for development over the standard Windows development environment.
 
-As a note for people using the Ubuntu WSL environment, Boost 1.63 is not in the standard repo on Ubuntu 14.04 LTSB and you need to either build it yourself, use a backports ppa or change your release stream from LTSB and update your Ubuntu install to a more recent version for easy access to prebuilt boost libraries of more recent Boost versions.
-
 ### Prerequisites
 
 - [Visual Studio 2017](https://www.visualstudio.com/downloads/)
-- [MySQL Server](https://dev.mysql.com/downloads/mysql/) 5.6 or later
-- [Boost](http://www.boost.org) version 1.65.0 MSVC 14.1
+- [MySQL Server](https://dev.mysql.com/downloads/mysql/5.7.html#downloads) 5.7. MySQL 8.0 is not compatible.
 - MySQL client (optional) ex: [HeidiSQL](https://www.heidisql.com/download.php)
 - [Git](https://git-scm.com/download/win) or a graphical Git client like [GitKracken](https://www.gitkraken.com)
 
@@ -79,6 +76,26 @@ Using [GitKracken](https://www.gitkraken.com) as example:
 3. Clone the Sapphire Launcher repository from https://github.com/SapphireMordred/SapphireLauncher.git
 
 ### Setup Development Environment
+
+#### Install MySQL 5.7
+
+1. Download the MySQL 5.7 installer (web or full is fine)
+   1a. If you download the web installer, you will need to manually filter 
+   ![MySQL Versions Selector](https://i.imgur.com/AIRvCDb.png)
+2. Select Custom as your installation type.
+3. Choose the latest version of MySQL 5.7 x86.
+
+   3a. If you only need development headers and libraries, you can deselect everything else.
+   ![Justlibs](https://i.imgur.com/8sD7hxt.png)
+
+   3b. Otherwise, make sure to install the server and server data files too.
+
+4. Wait for installation to complete.
+
+   4a. If you installed a server, you will be guided through setup.
+
+   4b. If you only installed development headers and libraries, you can cancel out of product configuration.
+
 #### Installing Visual Studio 2017 with C++ and C# support
 
 1. Download the Visual Studio 2017 installer and open it. (The community edition is fine!)
@@ -91,40 +108,6 @@ Using [GitKracken](https://www.gitkraken.com) as example:
 
    ![VS2017 Install 2](https://i.imgur.com/RzKVFe7.png)
 4. Wait for the installation to complete. You will be prompted to restart your computer.
-
-#### Install the Boost C++ library and compilers
-
-1. Download [Boost for Windows](https://dl.bintray.com/boostorg/release/1.65.0/binaries/boost_1_65_0-msvc-14.0-32.exe).
-    1. Sapphire on Windows requires Boost 1.65.0 at this time
-    2. Compiling on Windows requires the MSVC 14.1 binaries.
-    3. 32 bit is recommended at this time as the included zlib/libmysql only supports 32bit builds of Sapphire.
-
-2. Install Boost. This step may take a while as there are many files.
-
-3. Add Boost to your Windows Environment Variables. 
-
-   You can access this from the System Control Panel, and then clicking on Advanced System Settings.
-
-   ![CP](https://i.imgur.com/i4pS75r.png)
-
-   Then add the entries for Boost.
-
-   ![Env Vars](https://i.imgur.com/Vq7CNmW.png)
-
-   #### (Optional: Install CMake)
-
-   1. TODO
-
-   #### Install MySQL Server
-
-   1. [Download MySQL Community Server 5.7](https://dev.mysql.com/downloads/mysql/) or later.
-
-      1a. You can use premade setups like those found in WAMP, XAMPP, or others.
-
-   2. Install MySQL Server and make note of the password you set. 
-
-      2a. You can set up additional users later.
-
    ​
 ### Build the Project
 
@@ -134,20 +117,15 @@ Using [GitKracken](https://www.gitkraken.com) as example:
 
    2a. If you're using external CMake, open the generated SLN file instead.
 
-3. If a CMake cache was not generated, open the CMakeSettings.json file in Visual Studio.
+3. If a CMake cache was not generated, select a Build Configuration.
+   3a. Your MySQL installation will need to match your Build Configuruation. (x86 requires 32-bit MySQL. x64 requires 64-bit MySQL).
 
-4. Edit the cmake generator fields from `Visual Studio 14 2015` to `Visual Studio 15 2017` and save the file. CMake will start generating a cache. This may take a few minutes depending on your computer.
-
-   ![cmakesettings](https://i.imgur.com/ZF2ruPN.png)
-
-   4a. You can regenerate the CMake cache from the CMake menu or by right-clicking the CMakeLists.txt file.
-
-5. Build the solution. Depending on how your Visual Studio is configured, you can build by:
+4. Build the solution. Depending on how your Visual Studio is configured, you can build by:
    `CMake` menu > `Build All`
    `Build` menu > `Build All`
    Right-click the CMakeLists.txt file and select `Build`
 
-6. Files will be generated in the `Sapphire source folder`\bin
+5. Files will be generated in the `Sapphire source folder`\bin
 
 ### Build the Launcher
 
@@ -165,16 +143,16 @@ Using [GitKracken](https://www.gitkraken.com) as example:
 ### Configure Sapphire Servers
 
 1. Open the `Sapphire source`\bin\config folder. 
-2. Open each server's settings.xml file.
-3. Adjust the **ListenIp**, **ZoneIp**, and **RestHost**  IP addresses if needed. For a local server for testing, keep these as `127.0.0.1`
-4. Adjust the **DataPath**'s of the server's settings.xml, to your FFXIV installation's game\sqpack\folder. Double backslashes are required. This will need to be adjusted to `C:\\Program Files (x86)\\SquareEnix\\FINAL FANTASY XIV - A Realm Reborn\\game\\sqpack\\` if you have installed FFXIV to its default location.
-5. Adjust the MySQL settings to match your MySQL server. 
+2. Copy config.ini.default to config.ini and open your copy to personalize it.
+3. Adjust the MySQL settings to match your MySQL server. 
    **Host** - the IP of the machine your MySQL server is running on. Default: `127.0.0.1`
    **Port** - the port that the MySQL server can be accessed on. Default: `3306`
+   **Database** - the database name for your Sapphire server. Default: `sapphire`
    **Username** - the username for your MySQL server. Default: `root`
    **Pass** - the password for your MySQL server. Use the password you set during MySQL Server installation. If you used a pre-packaged MySQL server, the default root password may be blank or vary.
-   **Database** - the database name for your Sapphire server. Default: `sapphire`
-6. Each configuration file also has server-specific parameters. Do not adjust these unless you are familiar with them.
+4. Adjust the **DataPath**'s of the server's settings.xml, to your FFXIV installation's game\sqpack\folder. Double backslashes are required. This will need to be adjusted to `C:\\Program Files (x86)\\SquareEnix\\FINAL FANTASY XIV - A Realm Reborn\\game\\sqpack` if you have installed FFXIV to its default location.
+5. Adjust the **ZoneHost**, **LobbyHost**, and **RestHost**  IP addresses if needed. For a local server for testing, keep these as `127.0.0.1`
+6. Adjust any other server-specific configuration in their appropriate sections.
 
 ### Import the Database
 
@@ -223,6 +201,8 @@ Using a graphical MySQL client such as HeidiSQL:
    Note 2: The REST server requires Port 80 to function. Ensure no other programs are using this port like Skype, Apache/httpd, etc.
 4. Start sapphire_zone.exe
    Note: You may be prompted by Windows Firewall to allow access.
+
+Note: If your filesystem permissions are strict, you may need to create the logs folder yourself, or the servers will crash on launch.
 
 ### Connecting to a Server
 
