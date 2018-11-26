@@ -201,8 +201,7 @@ Using a graphical MySQL client such as HeidiSQL:
    Note 2: The REST server requires Port 80 to function. Ensure no other programs are using this port like Skype, Apache/httpd, etc.
 4. Start sapphire_zone.exe
    Note: You may be prompted by Windows Firewall to allow access.
-
-Note: If your filesystem permissions are strict, you may need to create the logs folder yourself, or the servers will crash on launch.
+5. Create a folder called "log" if it does not already exist. The servers **will** crash if your file permissions prevent creating this folder.
 
 ### Connecting to a Server
 
