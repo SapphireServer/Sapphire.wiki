@@ -29,7 +29,7 @@ Sapphire will also operate correctly (save for unforeseen issues) within the Win
 - [Visual Studio 2017](https://www.visualstudio.com/downloads/)
 - [MySQL Server](https://dev.mysql.com/downloads/mysql/5.7.html#downloads) 5.7. MySQL 8.0 is not compatible.
 - MySQL client (optional) ex: [HeidiSQL](https://www.heidisql.com/download.php)
-- [Git](https://git-scm.com/download/win) or a graphical Git client like [GitKracken](https://www.gitkraken.com)
+- [Git](https://git-scm.com/download/win) or a graphical Git client like [GitKraken](https://www.gitkraken.com)
 
 Installation of these will be explained later in the guide.
 
@@ -61,17 +61,17 @@ Installation of these will be explained later in the guide.
 
 #### Visual Git client
 
-Using [GitKracken](https://www.gitkraken.com) as example:
+Using [GitKraken](https://www.gitkraken.com) as example:
 
-1. Open GitKracken, and select to clone new repository from https://github.com/SapphireMordred/Sapphire.git and choose a folder to save the files.
+1. Open GitKraken, and select to clone new repository from https://github.com/SapphireMordred/Sapphire.git and choose a folder to save the files.
 
-   ![GitKracken1](https://i.imgur.com/ook3SMi.png)
+   ![GitKraken1](https://i.imgur.com/ook3SMi.png)
 
 2. Choose "yes" to initialize submodules.
 
    2a. To update the source, you can visually click on a newer commit or use the git pull button. To update the submodules, right click on the submodule and choose the "update" option.
 
-   ![GitKracken2](https://i.imgur.com/zjNmCT6.png)
+   ![GitKraken2](https://i.imgur.com/zjNmCT6.png)
 
 3. Clone the Sapphire Launcher repository from https://github.com/SapphireMordred/SapphireLauncher.git
 
