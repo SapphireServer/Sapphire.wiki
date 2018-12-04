@@ -35,3 +35,4 @@ The parameter `<player>` is to be replaced by either: nothing to target yourself
 |     `time`|  `//gm time <amount>`     | Offsets the current Eorzea by the amount entered |
 |     `tribe`| `//gm tribe <tribeid> <player>`  | Sets the current tribe of a player         |
 |     `weather`| `//gm weather <weatherid>`      | Sets the active weather in the current zone<br>The id `0` sets the weather back to its regular cycle  |
+|     `wireframe`| `//gm wireframe`      | Toggles wireframe rendering on the calling character |
