@@ -34,7 +34,7 @@ This place lists the Current Debug Commands (! Commands)
 
 | Name | Usage | Details |
 |---------|-------|---------|
-| `bnpc` |   `!add bnpc <bNPCTemplateName>`   | Spawns the entered bNPC on the calling character<br>(make sure you enter the bNPC's name and not its ID, for example, `!add bnpc littleladybug_49`)|
+| `bnpc` |   `!add bnpc <bNPCTemplateName>`   | Spawns the entered bNPC on the calling character (make sure you enter the bNPC's name and not its ID, for example, `!add bnpc littleladybug_49`)|
 | `status` |   `!add status <StatusID> <Duration> <Param>`   | Inflicts the entered Status Effect to the calling character |
 | `title` |   `!add title <TitleID>`   | Adds the entered Title to the list of available Titles|
 | `op` |   `!add op <OpCode>`   | Sends the OpCode entered  |
