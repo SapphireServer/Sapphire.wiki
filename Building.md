@@ -23,7 +23,7 @@ After a git clone, cd into the repository and initialise the library submodules.
 
 ### Install Dependencies
 
-Sapphire requires CMake and a C++ compiler to build. The specifics are best left for the OS documentation in the side bar to the right. You will also need a copy of the Boost, MySQL, and zlib libraries plus the Sapphire bundled libraries. Except for Boost, all of these can be found in the git submodule. If you used the tarball for whatever reason, you'll need to download them separately into `src/libraries`.
+Sapphire requires CMake and a C++ compiler to build. The specifics are best left for the OS documentation in the side bar to the right. You will also need a copy of the the MySQL 5.7 and zlib libraries plus the Sapphire bundled libraries. All of these can be found in the git submodule (see `deps` folder), but you may wish to use system libraries. If you used the tarball for whatever reason, you'll need to download them separately into `deps`.
 
 
 ### Compile Project
@@ -33,4 +33,4 @@ Once you have the dependencies setup, you can run CMake either in CLI, the CMake
 
 ### Install Servers
 
-The servers currently have no installation or packaging target but can be run as is. Load up the data into your DB with the packaged scripts, configure the server `settings_*.xml` files, and start the processes. You can then use the launcher injector to point your client at the servers.
+The servers currently have no installation or packaging target but can be run as is. Load up the data into your DB with the DBM tool, configure the servers in the `config/config.ini.default` file, and start the processes. You can then use the launcher injector to point your client at the servers.
