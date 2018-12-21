@@ -33,4 +33,4 @@ Once you have the dependencies setup, you can run CMake either in CLI, the CMake
 
 ### Install Servers
 
-The servers currently have no installation or packaging target but can be run as is. Load up the data into your DB with the DBM tool, configure the servers in the `config/config.ini.default` file, and start the processes. You can then use the launcher injector to point your client at the servers.
+The servers currently have no installation or packaging target but can be run as is. Load up the data into your DB with the DBM tool, start any server once to generate a default config file, then configure the servers in the `config/config.ini` file, and start the servers. You can then use the launcher to point your client at the servers.
