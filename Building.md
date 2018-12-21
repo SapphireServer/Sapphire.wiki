@@ -28,7 +28,7 @@ Sapphire requires CMake and a C++ compiler to build. The specifics are best left
 
 ### Compile Project
 
-Once you have the dependencies setup, you can run CMake either in CLI, the CMake GUI, or your IDE of choice to generate project files for your compiler. After that it's as simple as building the resulting project file. The resulting binaries should be in the top level `bin` directory, along with a `config` directory and XML settings files for each of the servers.
+Once you have the dependencies setup, you can run CMake either in CLI, the CMake GUI, or your IDE of choice to generate project files for your compiler. After that it's as simple as building the resulting project file. The resulting binaries should be in the top level `bin` directory, along with a `config` directory with settings for each of the servers.
 
 
 ### Install Servers
