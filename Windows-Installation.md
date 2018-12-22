@@ -17,6 +17,7 @@
       - [GUI Client](#gui-client)
 8. [Running the Server](#running-the-server)
    - [Connecting to a Server](#connecting-to-a-server)
+9. [Common Issues](#common-issues)
 
 ### Windows Linux Subsystem
 
@@ -51,6 +52,8 @@ Installation of these will be explained later in the guide.
    ```
    ![Git commands for Sapphire](https://i.imgur.com/f9VQvHz.png)
 
+   2b. If you want to switch to another branch (develop), use `git checkout NAMEOFBRANCH` to do so.
+
 3. Clone the Sapphire Launcher source
 
   ```sh
@@ -83,12 +86,21 @@ Using [GitKraken](https://www.gitkraken.com) as example:
    1a. If you download the web installer, you will need to manually filter 
    ![MySQL Versions Selector](https://i.imgur.com/AIRvCDb.png)
 2. Select Custom as your installation type.
-3. Choose the latest version of MySQL 5.7 x86.
+3. Choose the latest version of MySQL 5.7.
 
    3a. If you only need development headers and libraries, you can deselect everything else.
    ![Justlibs](https://i.imgur.com/8sD7hxt.png)
 
    3b. Otherwise, make sure to install the server and server data files too.
+
+   3c. **NOTE**: The architecture matters! If you install 32-bit MySQL, you must compile Sapphire as x86. If you install 64-bit MySQL, compile Sapphire for x64.
+
+   3d. Copy the libmysql.dll file from your MySQL installation to the Sapphire Source's bin folder. The executable files will not run at this time if you skip this step.
+
+  ```
+  32-bit location: C:\Program Files (x86)\MySQL\MySQL Server 5.7\lib
+  64-bit location: C:\Program Files\MySQL\MySQL Server 5.7\lib
+  ```
 
 4. Wait for installation to complete.
 
@@ -157,15 +169,14 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 ### Import the Database
 
 #### Bash CLI
-1. Go to the `Sapphire source\sql` folder.
-   1. Edit `import.sh` to match your environment. These settings will assume you are running all servers on the same computer you're currently using. The command paths may need to be adjusted to your environment.
-      IMPORT_PATH="`full path to your Sapphire source folder\\sql.`"
-      **Note**: This path needs to use double forward slashes.
-      **Ex**: `C://Users//[your username here]//Documents//Sapphire//sql//`
-      USER=`your MySQL username`
-      PASS=`your MySQL password (can be blank)`
-      DBNAME=`your Sapphire database name`
-   2. Run the `import.sh` file.
+1. Go to the `Sapphire source\bin` folder.
+2. Use the DMB application to set up your database with the following commands.
+   2a. Adjust the user, password, and database name to fit your environment.
+   2b. **NOTE**: the DBM is still being developed. 
+```bash
+.\dbm --mode initialize --user root --database sapphire --sfile sql/schema/schema.sql --ifile sql/schema/inserts.sql
+.\dbm --mode liquidate --user root --database sapphire --force
+```
 
 #### GUI Client
 
@@ -220,3 +231,12 @@ Using a graphical MySQL client such as HeidiSQL:
 
    ![launcher login](https://i.imgur.com/tjpZYZS.png)
 7. Create an account if needed and login.
+
+### Common Issues
+* The program crashes with "abort" and nothing else.
+   1. Are there any files or folders missing? (Log folder, libmysql.dll that matches your build architecture?)
+   2. Did you try to run it from Visual Studio from the Debug launcher?
+* API and World both crash because of this "DataPath" thing.
+   1. Please re-read the configuration guide. The default game path in the configuration is not the default FFXIV install location.
+* I logged in, but this game feature isn't working!
+   1. Sapphire is in a constant state of development. Is the feature you're trying to use actually implemented? Is it scripted, if needed? 
