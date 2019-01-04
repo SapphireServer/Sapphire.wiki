@@ -5,8 +5,8 @@
 1. [Windows Linux Subsystem](#windows-linux-subsystem)
 2. [Prerequisites](#prerequisites)
 3. [Obtaining the Source](#obtaining-the-source)
-   - [Git Command Line](#git-command-line)
-   - [Visual Git client](#visual-git-client)
+   1. [Git Command Line](#git-command-line)
+   2. [Visual Git client](#visual-git-client)
 4. [Setup Development Environment](#setup-development-environment)
 5. [Build the Project](#build-the-project)
 6. [Build the Launcher](#build-the-launcher)
@@ -14,7 +14,7 @@
    1. [Configure Sapphire Servers](#configure-sapphire-servers)
    2. [Import the Database](#import-the-database)
 8. [Running the Server](#running-the-server)
-   - [Connecting to a Server](#connecting-to-a-server)
+   1. [Connecting to a Server](#connecting-to-a-server)
 9. [Common Issues](#common-issues)
 
 ### Windows Linux Subsystem
