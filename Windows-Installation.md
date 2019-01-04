@@ -13,8 +13,6 @@
 7. [Configuration](#configuration)
    1. [Configure Sapphire Servers](#configure-sapphire-servers)
    2. [Import the Database](#import-the-database)
-      - [Bash CLI](#bash-cli)
-      - [GUI Client](#gui-client)
 8. [Running the Server](#running-the-server)
    - [Connecting to a Server](#connecting-to-a-server)
 9. [Common Issues](#common-issues)
@@ -168,39 +166,14 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
 ### Import the Database
 
-#### Bash CLI
 1. Go to the `Sapphire source\bin` folder.
-2. Use the DMB application to set up your database with the following commands.
+2. Use the DBM application to set up your database with the following commands.
    2a. Adjust the user, password, and database name to fit your environment.
    2b. **NOTE**: the DBM is still being developed. 
 ```bash
-.\dbm --mode initialize --user root --database sapphire --sfile sql/schema/schema.sql --ifile sql/schema/inserts.sql
-.\dbm --mode liquidate --user root --database sapphire --force
+.\dbm --mode initialize --user root --database sapphire
+.\dbm --mode liquidate --user root --database sapphire
 ```
-
-#### GUI Client
-
-Using a graphical MySQL client such as HeidiSQL:
-
-1. Download [HeidiSQL](https://www.heidisql.com/download.php). You can install it or use the Portable installation.
-2. Run HeidiSQL and add a new server session. Adjust the settings to match your MySQL server. Then click Open.
-   **Hostname / IP** - the hostname or IP of your server default: `127.0.0.1`
-   **User** - the username for your MySQL server. Default: `root`
-   **Password** - the password for your MySQL server. Use the password you set during MySQL Server installation. If you used a pre-packaged MySQL server, the default root password may be blank or vary.
-   **Port** - the port that the MySQL server can be accessed on. Default: `3306`
-3. Create a new database named `sapphire`. The default options are fine.
-   Note: If you want to name your database something else, adjust the other config above.
-
-   ![new db](https://i.imgur.com/Hh3wCkK.png)
-4. Select the `sapphire` database so it is highlighted. Then go to `File` > `Run SQL File`
-
-   ![run sql 1](https://i.imgur.com/j1OnP4U.png)
-5. Navigate to your `Sapphire source\sql` folder and select all of the files. HeidiSQL will then run each file on the `sapphire` database.
-
-   ![run sql 2](https://i.imgur.com/hvAKK9V.png)
-6. Refresh HeidiSQL to verify the import was successful. You may need to run the update.sql file again if it contains any data.
-
-   ![db import](https://i.imgur.com/ad1YLXe.png)
 
 ## Running the Server
 
