@@ -161,11 +161,15 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
 1. Go to the `Sapphire source\bin` folder.
 2. Use the DBM application to set up your database with the following commands.
-   2a. Adjust the user, password, and database name to fit your environment.
-   2b. **NOTE**: the DBM is still being developed. 
+   2a. Adjust the user, password by adding a --pass if needed, and database name to fit your environment.
+   2b. **NOTE**: the DBM is still being developed.
+   2c. You can find all of the DBM options by running the program in the command line.
 ```bash
 .\dbm --mode initialize --user root --database sapphire
-.\dbm --mode liquidate --user root --database sapphire
+```
+3. If you need to delete your sapphire database, run the liquidate command.
+```bash
+.\dbm --mode liquidate --user root --database sapphire --force
 ```
 
 ## Running the Server
