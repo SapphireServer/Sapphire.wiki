@@ -128,7 +128,7 @@ Using [GitKraken](https://www.gitkraken.com) as example:
    `Build` menu > `Build All`
    Right-click the CMakeLists.txt file and select `Build`
 
-5. Files will be generated according to the buildRoot path specified in your CMakeSettings.json file. By default this is **%userprofile%\CMakeBuild**\{hash}\build\{build configuration}. 
+5. Files will be generated according to the buildRoot path specified in your CMakeSettings.json file. By default this is **%userprofile%\CMakeBuild**\{hash}\build\{build configuration}. The full path assuming a default installation of Windows 7 or later is `C:\Users\[your username here]\CMakeBuild`
 
 ### Build the Launcher
 
