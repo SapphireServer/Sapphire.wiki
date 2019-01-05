@@ -84,21 +84,14 @@ Using [GitKraken](https://www.gitkraken.com) as example:
    1a. If you download the web installer, you will need to manually filter 
    ![MySQL Versions Selector](https://i.imgur.com/AIRvCDb.png)
 2. Select Custom as your installation type.
-3. Choose the latest version of MySQL 5.7.
+3. Choose the latest version of MySQL 5.7, x64.
 
    3a. If you only need development headers and libraries, you can deselect everything else.
    ![Justlibs](https://i.imgur.com/8sD7hxt.png)
 
    3b. Otherwise, make sure to install the server and server data files too.
 
-   3c. **NOTE**: The architecture matters! If you install 32-bit MySQL, you must compile Sapphire as x86. If you install 64-bit MySQL, compile Sapphire for x64.
-
-   3d. Copy the libmysql.dll file from your MySQL installation to the Sapphire Source's bin folder. The executable files will not run at this time if you skip this step.
-
-  ```
-  32-bit location: C:\Program Files (x86)\MySQL\MySQL Server 5.7\lib
-  64-bit location: C:\Program Files\MySQL\MySQL Server 5.7\lib
-  ```
+   3c. **NOTE**: The architecture matters! If you installed 32-bit MySQL, you must compile Sapphire as x86, which has been dropped from newer commits. Please install 64-bit MySQL, and compile Sapphire for x64.
 
 4. Wait for installation to complete.
 
@@ -135,7 +128,7 @@ Using [GitKraken](https://www.gitkraken.com) as example:
    `Build` menu > `Build All`
    Right-click the CMakeLists.txt file and select `Build`
 
-5. Files will be generated in the `Sapphire source folder`\bin
+5. Files will be generated according to the buildRoot path specified in your CMakeSettings.json file. By default this is **%userprofile%\CMakeBuild**\{hash}\build\{build configuration}. 
 
 ### Build the Launcher
 
