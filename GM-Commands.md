@@ -18,6 +18,7 @@ The parameter `<player>` is to be replaced by either: nothing to target yourself
 |     `invis`|  `//gm invis` | Toggles the invisibility flag of the calling player (0 = invisible, 1 = visible)|
 |     `item`|  `//gm item <itemid> <player>`     | Adds an item into the inventory of a player         |
 |     `jump`|  `//gm jump <player>`     | Teleports to a player |
+|     `kick`|  `//gm kick <player>`     | Disconnects a player |
 |     `kill`|   `//gm kill <player>`   | Instantly kills ( if killable )<br>Defaults to current target if parameter `<player>` is missing |
 |     `lv`|  `//gm lv <level> <player>` | Sets the current level of a player  |
 |     `mp`|  `//gm mp <amount> <player>` | Sets the current MP of a player   |
