@@ -9,8 +9,8 @@ This place lists the Current Debug Commands (! Commands)
 | `script_reload` |   `!script_reload`   | Reloads all server scripts |
 | `unlock` |   `!unlock`   | Empties out State Flags |
 | `help` |   `!help`   | Shows registered commands for your GM Level and what they do |
-| `inject` | `!inject <packet file name>` | Injects a premade packet to the calling character |
-| `injectc` | `!injectc <packet file name>` | Injects a premade chat packet to the calling character |
+| `inject` | `!inject <file name>` | Injects a premade packet to the calling character |
+| `injectc` | `!injectc <file name>` | Injects a premade chat packet to the calling character |
 
 !Set Commands
 
