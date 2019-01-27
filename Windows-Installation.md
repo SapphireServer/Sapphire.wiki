@@ -179,12 +179,12 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 ## Running the Server
 
 1. Start your MySQL server if it is not running.
-2. Start sapphire_lobby.exe
+2. Start lobby.exe
    Note: You may be prompted by Windows Firewall to allow access.
-3. Start sapphire_api.exe
+3. Start api.exe
    Note: You may be prompted by Windows Firewall to allow access.
    Note 2: The REST server requires Port 80 to function. Ensure no other programs are using this port like Skype, Apache/httpd, etc.
-4. Start sapphire_zone.exe
+4. Start world.exe
    Note: You may be prompted by Windows Firewall to allow access.
 5. Create a folder called "log" if it does not already exist. The servers **will** crash if your file permissions prevent creating this folder.
 
