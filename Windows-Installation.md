@@ -146,13 +146,13 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 ### Configure Sapphire Servers
 
 1. Open the `Sapphire source`\bin\config folder. 
-2. Copy config.ini.default to config.ini and open your copy to personalize it.
+2. Copy global.ini.default to global.ini and open your copy to personalize it.
 3. Adjust the MySQL settings to match your MySQL server. 
-   **Host** - the IP of the machine your MySQL server is running on. Default: `127.0.0.1`
-   **Port** - the port that the MySQL server can be accessed on. Default: `3306`
-   **Database** - the database name for your Sapphire server. Default: `sapphire`
-   **Username** - the username for your MySQL server. Default: `root`
-   **Pass** - the password for your MySQL server. Use the password you set during MySQL Server installation. If you used a pre-packaged MySQL server, the default root password may be blank or vary.
+   1. **Host** - the IP of the machine your MySQL server is running on. Default: `127.0.0.1`
+   2. **Port** - the port that the MySQL server can be accessed on. Default: `3306`
+   3. **Database** - the database name for your Sapphire server. Default: `sapphire`
+   4. **Username** - the username for your MySQL server. Default: `root`
+   5. **Pass** - the password for your MySQL server. Use the password you set during MySQL Server installation. If you used a pre-packaged MySQL server, the default root password may be blank or vary.
 4. Adjust the **DataPath**'s of the server's settings.xml, to your FFXIV installation's game\sqpack\folder. Double backslashes are required. This will need to be adjusted to `C:\\Program Files (x86)\\SquareEnix\\FINAL FANTASY XIV - A Realm Reborn\\game\\sqpack` if you have installed FFXIV to its default location.
 5. Adjust the **ZoneHost**, **LobbyHost**, and **RestHost**  IP addresses if needed. For a local server for testing, keep these as `127.0.0.1`
 6. Adjust any other server-specific configuration in their appropriate sections.
