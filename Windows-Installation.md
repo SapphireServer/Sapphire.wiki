@@ -145,8 +145,8 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
 ### Configure Sapphire Servers
 
-1. Open the `Sapphire source`\bin\config folder. 
-2. Copy global.ini.default to global.ini and open your copy to personalize it.
+1. Open the `<root folder>\bin\config` folder. 
+2. Copy `global.ini.default` to `global.ini` and open your copy to personalize it.
 3. Adjust the MySQL settings to match your MySQL server. 
    1. **Host** - the IP of the machine your MySQL server is running on. Default: `127.0.0.1`
    2. **Port** - the port that the MySQL server can be accessed on. Default: `3306`
