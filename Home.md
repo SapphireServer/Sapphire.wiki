@@ -38,7 +38,7 @@ If you are comfortable setting up a development environment and building a proje
 
 ## How can I contribute?
 
-Pull requests to Sapphire are welcome. Please see documentation on the sidebar to the right, as well as the [code contributors guide](https://github.com/SapphireMordred/Sapphire/blob/master/CONTRIBUTING.md). Testing and debugging can also be of great help, so you don't need to know C++ to contribute. To get in touch, reach out to us on [Discord](https://discord.gg/xxcdCER).
+Pull requests to Sapphire are welcome. Please see documentation on the sidebar to the right, as well as the [code contributors guide](https://github.com/SapphireServer/Sapphire/blob/master/.github/CONTRIBUTING.md). Testing and debugging can also be of great help, so you don't need to know C++ to contribute. To get in touch, reach out to us on [Discord](https://discord.gg/xxcdCER).
 
 
 ## How can I get help?
