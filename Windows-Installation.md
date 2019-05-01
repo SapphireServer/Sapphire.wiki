@@ -13,6 +13,7 @@
 7. [Configuration](#configuration)
    1. [Configure Sapphire Servers](#configure-sapphire-servers)
    2. [Import the Database](#import-the-database)
+   3. [Generate the nav meshes](#generate-the-nav-meshes)
 8. [Running the Server](#running-the-server)
    1. [Connecting to a Server](#connecting-to-a-server)
 9. [Common Issues](#common-issues)
@@ -32,7 +33,6 @@ Sapphire will also operate correctly (save for unforeseen issues) within the Win
 
 Installation of these will be explained later in the guide.
 
-
 ### Obtaining the Source
 #### Git command line
 
@@ -41,8 +41,9 @@ Installation of these will be explained later in the guide.
 2. Clone the Sapphire source, including submodules
    ```sh
    git clone --recursive https://github.com/SapphireMordred/Sapphire.git
+   git checkout develop
    ```
-   2a. To update the main Sapphire  source, open a git bash shell from inside the Sapphire source directory and run the following
+   2a. To update the main Sapphire source, open a git bash shell from inside the Sapphire source directory and run the following
 
    ```sh
    git pull
@@ -64,7 +65,7 @@ Installation of these will be explained later in the guide.
 
 Using [GitKraken](https://www.gitkraken.com) as example:
 
-1. Open GitKraken, and select to clone new repository from https://github.com/SapphireMordred/Sapphire.git and choose a folder to save the files.
+1. Open GitKraken, and select to clone new repository from https://github.com/SapphireMordred/Sapphire.git and choose a folder to save the files. We recommend that you switch to the develop branch, as the Master branch may be behind on client compatibility. Especially after a recent patch.
 
    ![GitKraken1](https://i.imgur.com/ook3SMi.png)
 
@@ -145,7 +146,7 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
 ### Configure Sapphire Servers
 
-1. Open the `<root folder>\bin\config` folder. 
+1. Open the `Sapphire build\bin\config` folder. 
 2. Copy `global.ini.default` to `global.ini` and open your copy to personalize it.
 3. Adjust the MySQL settings to match your MySQL server. 
    1. **Host** - the IP of the machine your MySQL server is running on. Default: `127.0.0.1`
@@ -159,7 +160,7 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
 ### Import the Database
 
-1. Go to the `Sapphire source\bin` folder.
+1. Go to the `Sapphire build\bin` folder.
 2. Use the DBM application to set up your database with the following commands.
 
    2a. Adjust the user, password by adding a --pass if needed, and database name to fit your environment.
@@ -174,6 +175,24 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 3. If you need to delete your sapphire database, run the liquidate command.
 ```bash
 .\dbm --mode liquidate --user root --database sapphire --force
+```
+
+### Generate the nav meshes
+
+2. Run nav_export.exe and provide the path to your `FFXIV Installation\game\sqpack` folder
+3. Wait for nav meshes to be generated. This may take some time.
+
+1. Go to the `Sapphire build\bin\tools` folder.
+2. Use the nav_export application to generate obj files with the following commands.
+
+   2a. You will need to run this from a terminal or command line (cmd.exe, powershell, git bash, etc)
+
+   2b. Provide the program with the path to your `FFXIV Installation\game\sqpack\` folder.
+
+   2c. Wait for meshes to be generated. You can transfer them to later builds as long as no new maps have been added to the game.
+
+```bash
+.\nav_export "C:\Program Files (x86)\SquareEnix\FINAL FANTASY XIV - A Realm Reborn\game\sqpack" 
 ```
 
 ## Running the Server
