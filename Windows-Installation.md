@@ -179,17 +179,19 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
 ### Generate the nav meshes
 
-2. Run nav_export.exe and provide the path to your `FFXIV Installation\game\sqpack` folder
-3. Wait for nav meshes to be generated. This may take some time.
+**Note:** Make sure that you build nav_export in release. You can do this by changing the `Debug` dropdown in Visual Studio or adding the following argument to your CMake command line: `-DCMAKE_BUILD_TYPE=RelWithDebInfo`. Not building nav_export in release will make it take several hours to generate all the navmeshes instead of 5-10 minutes.
 
-1. Go to the `Sapphire build\bin\tools` folder.
-2. Use the nav_export application to generate obj files with the following commands.
+1. Run nav_export.exe and provide the path to your `FFXIV Installation\game\sqpack` folder
+2. Wait for nav meshes to be generated. This may take some time.
 
-   2a. You will need to run this from a terminal or command line (cmd.exe, powershell, git bash, etc)
+3. Go to the `Sapphire build\bin\tools` folder.
+4. Use the nav_export application to generate obj files with the following commands.
 
-   2b. Provide the program with the path to your `FFXIV Installation\game\sqpack\` folder.
+   4a. You will need to run this from a terminal or command line (cmd.exe, powershell, git bash, etc)
 
-   2c. Wait for meshes to be generated. You can transfer them to later builds as long as no new maps have been added to the game.
+   4b. Provide the program with the path to your `FFXIV Installation\game\sqpack\` folder.
+
+   4c. Wait for meshes to be generated. You can transfer them to later builds as long as no new maps have been added to the game.
 
 ```bash
 .\nav_export "C:\Program Files (x86)\SquareEnix\FINAL FANTASY XIV - A Realm Reborn\game\sqpack" 
