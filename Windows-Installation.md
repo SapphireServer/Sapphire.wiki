@@ -56,7 +56,7 @@ Installation of these will be explained later in the guide.
 3. Clone the Sapphire Launcher source
 
   ```sh
-  git clone https://github.com/SapphireMordred/SapphireLauncher.git
+  git clone https://github.com/SapphireServer/SapphireLauncher.git
   ```
   ![Sapphire launcher](https://i.imgur.com/GidIjeM.png)
 
@@ -65,7 +65,7 @@ Installation of these will be explained later in the guide.
 
 Using [GitKraken](https://www.gitkraken.com) as example:
 
-1. Open GitKraken, and select to clone new repository from https://github.com/SapphireMordred/Sapphire.git and choose a folder to save the files. We recommend that you switch to the develop branch, as the Master branch may be behind on client compatibility. Especially after a recent patch.
+1. Open GitKraken, and select to clone new repository from https://github.com/SapphireServer/Sapphire.git and choose a folder to save the files. We recommend that you switch to the develop branch, as the Master branch may be behind on client compatibility. Especially after a recent patch.
 
    ![GitKraken1](https://i.imgur.com/ook3SMi.png)
 
@@ -75,7 +75,7 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
    ![GitKraken2](https://i.imgur.com/zjNmCT6.png)
 
-3. Clone the Sapphire Launcher repository from https://github.com/SapphireMordred/SapphireLauncher.git
+3. Clone the Sapphire Launcher repository from https://github.com/SapphireServer/SapphireLauncher.git
 
 ### Setup Development Environment
 
