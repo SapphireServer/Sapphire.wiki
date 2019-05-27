@@ -40,7 +40,7 @@ Installation of these will be explained later in the guide.
 
 2. Clone the Sapphire source, including submodules
    ```sh
-   git clone --recursive https://github.com/SapphireMordred/Sapphire.git
+   git clone --recursive https://github.com/SapphireServer/Sapphire.git
    git checkout develop
    ```
    2a. To update the main Sapphire source, open a git bash shell from inside the Sapphire source directory and run the following
