@@ -26,7 +26,7 @@ yum groupinstall -y development
 
 Install development headers and tools:
 ```shell
-yum install -y boost-devel cmake git libmysqlclient-devel zlib-devel
+yum install -y cmake git libmysqlclient-devel zlib-devel
 ```
 
 After installing all dependencies, you can proceed to [download](#download), [build](#build), and [configure](#configure).
@@ -42,7 +42,7 @@ apt install -y build-essential
 
 Install development headers and tools:
 ```shell
-apt install cmake git libboost-dev libmysqlclient-dev zlib1g-dev
+apt install cmake git libmysqlclient-dev zlib1g-dev
 ```
 
 After installing all dependencies, you can proceed to [download](#download), [build](#build), and [configure](#configure).
@@ -57,7 +57,7 @@ pacman -Sy --needed base-devel
 
 Install development headers and tools:
 ```shell
-pacman -Sy boost-libs cmake git libmariadbclient
+pacman -Sy cmake git libmariadbclient
 ```
 
 After installing all dependencies, you can proceed to [download](#download), [build](#build), and [configure](#configure).
@@ -81,4 +81,4 @@ make -j 4
 
 ## Configure
 
-The build will output the binaries into `bin/` in the top level folder, along with a subdirectory for config files. You will need the game data files plus a running MySQL DB to point the binaries at. You can then run the servers as normal processes.
+The build will output the binaries into `bin/` in the folder you invoke cmake from, along with a nested subdirectory for config files. You will need the game data files plus a running MySQL DB to point the binaries at. You can then run the servers as normal processes.
