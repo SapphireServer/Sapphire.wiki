@@ -13,7 +13,8 @@
 7. [Configuration](#configuration)
    1. [Configure Sapphire Servers](#configure-sapphire-servers)
    2. [Import the Database](#import-the-database)
-   3. [Generate the nav meshes](#generate-the-nav-meshes)
+   3. [Update the database](#updating-the-database)
+   4. [Generate the nav meshes](#generate-the-nav-meshes)
 8. [Running the Server](#running-the-server)
    1. [Connecting to a Server](#connecting-to-a-server)
 9. [Common Issues](#common-issues)
@@ -175,6 +176,16 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 3. If you need to delete your sapphire database, run the liquidate command.
 ```bash
 .\dbm --mode liquidate --user root --database sapphire --force
+```
+**Note:** If you have configured your database settings correctly in global.ini, the `--user` `--pass` and `--database` parameters are optional for all dbm commands.
+
+### Updating the database
+If you're updating sapphire to a new(er) version and not doing a clean setup, you might need to update the database to a newer version. This is unlikely to be a destructive action, but due to the nature of the project things may be lost. If you're concerned, feel free to ask.
+
+You do not need to do this if you're doing a clean setup of Sapphire, if you are, this will be done for you during the previous step.
+
+```bash
+./dbm --mode migrate --user root --database sapphire
 ```
 
 ### Generate the nav meshes
