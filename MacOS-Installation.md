@@ -5,7 +5,7 @@ You will need a development environment and at least OS X El Capitan (macOS High
 ### Setup Dependencies
 
 ```shell
-brew install boost@1.65 cmake git mysql zlib
+brew install cmake git mysql zlib
 ```
 
 ### Clone the Source
@@ -20,13 +20,13 @@ git submodule init
 
 ```shell
 mkdir build && cd build
-cmake .. -DCMAKE_CXX_COMPILER=/usr/bin/clang++ -DBOOST_ROOT=/usr/local/Cellar/boost@1.65/1.65.0
+cmake .. -DCMAKE_CXX_COMPILER=/usr/bin/clang++
 make -j 4
 ```
 
 ### Configure
 
-The build will output the binaries into `bin/` in the top level folder, along with a subdirectory for config files. You will need the game data files plus a running DB to point the binaries at.
+The build will output the binaries into `bin/` in the folder you invoke cmake from, along with a subdirectory for config files. You will need the game data files plus a running DB to point the binaries at.
 
 ```shell
 # configure MySQL, skip this if it's already running
