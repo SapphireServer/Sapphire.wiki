@@ -182,7 +182,7 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 ### Updating the database
 If you're updating sapphire to a new(er) version and not doing a clean setup, you might need to update the database to a newer version. This is unlikely to be a destructive action, but due to the nature of the project things may be lost. If you're concerned, feel free to ask.
 
-You do not need to do this if you're doing a clean setup of Sapphire, if you are, this will be done for you during the previous step.
+You do not need to do this if you're doing a clean setup of Sapphire, if you are, this will be done for you during the previous step automagically.
 
 ```bash
 ./dbm --mode migrate --user root --database sapphire
