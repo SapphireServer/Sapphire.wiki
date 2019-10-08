@@ -93,7 +93,7 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
    3b. Otherwise, make sure to install the server and server data files too.
 
-   3c. **NOTE**: The architecture matters! If you installed 32-bit MySQL, you must compile Sapphire as x86, which has been dropped from newer commits. Please install 64-bit MySQL, and compile Sapphire for x64.
+   3c. **NOTE**: The architecture matters! If you installed 32-bit MySQL, you must compile Sapphire as x86, which is no longer supported. Please install 64-bit MySQL, and compile Sapphire for x64.
 
 4. Wait for installation to complete.
 
@@ -150,7 +150,7 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 1. Open the `Sapphire build\bin\config` folder. 
 2. Copy `global.ini.default` to `global.ini` and open your copy to personalize it.
 3. Adjust the MySQL settings to match your MySQL server. 
-   1. **Host** - the IP of the machine your MySQL server is running on. Default: `127.0.0.1`
+   1. **Host** - the IP of the machine your MySQL server is running on. Default: `127.0.0.1`. If you have added a new user, make sure that the host entry on the new MySQL user replicates the host you're connecting to otherwise MySQL will not let you connect.
    2. **Port** - the port that the MySQL server can be accessed on. Default: `3306`
    3. **Database** - the database name for your Sapphire server. Default: `sapphire`
    4. **Username** - the username for your MySQL server. Default: `root`
