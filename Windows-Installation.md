@@ -23,12 +23,14 @@
 
 If you're not sure what this is, you can [skip this section](#prerequisites) and continue onto the general Windows installation guide, otherwise keep reading.
 
-Sapphire will also operate correctly (save for unforeseen issues) within the Windows Linux Subsystem (WSL) and is actively tested in this environment. While setup will not covered in this guide, please note that it does work and you may prefer to use this environment for development over the standard Windows development environment. CLion has a very stable integration for WSL which may be preferable over Visual Studio.
+Sapphire will also operate correctly (save for unforeseen issues) within the Windows Linux Subsystem (WSL) and is actively tested in this environment. While setup will not covered in this guide, please note that it does work and you may prefer to use this environment for development over the standard Windows development environment. You can refer to the [Linux Installation Guide](../Linux-Installation) as the steps are the same regardless of where your Linux installation is hosted. CLion has a very stable integration for WSL which may be preferable over Visual Studio.
 
 ### Prerequisites
 
-- [Visual Studio 2017](https://www.visualstudio.com/downloads/)
-- [MySQL Server](https://dev.mysql.com/downloads/mysql/5.7.html#downloads) 5.7. MySQL 8.0 is not compatible.
+- [Visual Studio 2017](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)
+Visual Studio 2019 has breaking changes. You will need to make adjustments to the source code to compile with VS2019.
+- MySQL Server 5.7. MySQL 8.0 is not compatible. Use this if you already have it.
+Alternatively, [MariaDB 10.3](https://downloads.mariadb.org/) **(Recommended)**
 - MySQL client (optional) ex: [HeidiSQL](https://www.heidisql.com/download.php)
 - [Git](https://git-scm.com/download/win) or a graphical Git client like [GitKraken](https://www.gitkraken.com)
 
@@ -80,7 +82,9 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
 ### Setup Development Environment
 
-#### Install MySQL 5.7
+#### Install MySQL 5.7 or MariaDB 10.3
+
+These screenshots will assume you're installing MySQL. The MariaDB ones should look similar.
 
 1. Download the MySQL 5.7 installer (web or full is fine)
    1a. If you download the web installer, you will need to manually filter 
@@ -93,7 +97,7 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
    3b. Otherwise, make sure to install the server and server data files too.
 
-   3c. **NOTE**: The architecture matters! If you installed 32-bit MySQL, you must compile Sapphire as x86, which is no longer supported. Please install 64-bit MySQL, and compile Sapphire for x64.
+   3c. **NOTE**: The architecture matters! Please install 64-bit MySQL, and compile Sapphire for x64.32-bit support has been dropped.
 
 4. Wait for installation to complete.
 
@@ -241,5 +245,7 @@ You do not need to do this if you're doing a clean setup of Sapphire, if you are
    2. Did you try to run it from Visual Studio from the Debug launcher?
 * API and World both crash because of this "DataPath" thing.
    1. Please re-read the configuration guide. The default game path in the configuration is not the default FFXIV install location.
+* I logged in, but the Lobby/World servers aren't working. Actually, nothing implemented works.
+   1. Is your client up to date? Are the packet opcodes for your server also up to date? Check on discord in the #ffxiv-opcodes channel.
 * I logged in, but this game feature isn't working!
    1. Sapphire is in a constant state of development. Is the feature you're trying to use actually implemented? Is it scripted, if needed? 
