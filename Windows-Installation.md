@@ -27,10 +27,10 @@ Sapphire will also operate correctly (save for unforeseen issues) within the Win
 
 ### Prerequisites
 
-- [Visual Studio 2017](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)
-Visual Studio 2019 has breaking changes. You will need to make adjustments to the source code to compile with VS2019.
+- [Visual Studio 2019](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=16)
+Visual Studio 2019 has breaking changes. Older versions may not work.
 - MySQL Server 5.7. MySQL 8.0 is not compatible. Use this if you already have it.
-Alternatively, [MariaDB 10.3](https://downloads.mariadb.org/) **(Recommended)**
+Alternatively, [MariaDB 10.3/10.4/10.5](https://downloads.mariadb.org/) **(Recommended)**
 - MySQL client (optional) ex: [HeidiSQL](https://www.heidisql.com/download.php)
 - [Git](https://git-scm.com/download/win) or a graphical Git client like [GitKraken](https://www.gitkraken.com)
 
@@ -82,7 +82,7 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
 ### Setup Development Environment
 
-#### Install MySQL 5.7 or MariaDB 10.3
+#### Install MySQL 5.7 or MariaDB 10.3, 10.4, or 10.5
 
 These screenshots will assume you're installing MySQL. The MariaDB ones should look similar.
 
@@ -105,9 +105,9 @@ These screenshots will assume you're installing MySQL. The MariaDB ones should l
 
    4b. If you only installed development headers and libraries, you can cancel out of product configuration.
 
-#### Installing Visual Studio 2017 with C++ and C# support
+#### Installing Visual Studio 2019 with C++ and C# support
 
-1. Download the Visual Studio 2017 installer and open it. (The community edition is fine!)
+1. Download the Visual Studio 2019 installer and open it. (The community edition is fine!) **NOTE:** These screenshots are from Visual Studio 2017. The 2019 installer is basically the same. Make sure you have the latest version of VS2019 and the MSVC v142 - VS 2019 C++ x64/x86 build tools package. It should be selected by default.
 
    ![VS2017 download](https://i.imgur.com/ES38HzD.png)
 2. Run the installer selecting the .Net Desktop development and Desktop development with C++ options.
@@ -120,14 +120,14 @@ These screenshots will assume you're installing MySQL. The MariaDB ones should l
    ​
 ### Build the Project
 
-1. Open Visual Studio 2017
+1. Open Visual Studio 2019
 
 2. Using the "Open Folder" file option, browse to the Sapphire source code folder. The project should open and CMake may begin generating a cache automatically. 
 
    2a. If you're using external CMake, open the generated SLN file instead.
 
 3. If a CMake cache was not generated, select a Build Configuration.
-   3a. Your MySQL installation will need to match your Build Configuruation. (x86 requires 32-bit MySQL. x64 requires 64-bit MySQL).
+   3a. Your MySQL installation will need to match your Build Configuruation. (Make sure you install **64 bit** versions.)
 
 4. Build the solution. Depending on how your Visual Studio is configured, you can build by:
    `CMake` menu > `Build All`
