@@ -189,7 +189,7 @@ If you're updating sapphire to a new(er) version and not doing a clean setup, yo
 You do not need to do this if you're doing a clean setup of Sapphire, if you are, this will be done for you during the previous step automagically.
 
 ```bash
-./dbm --mode migrate --user root --database sapphire
+.\dbm --mode migrate --user root --database sapphire
 ```
 
 ### Generate the nav meshes
