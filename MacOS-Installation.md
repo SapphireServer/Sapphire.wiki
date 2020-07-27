@@ -11,9 +11,10 @@ brew install cmake git mysql zlib
 ### Clone the Source
 
 ```shell
-git clone https://github.com/SapphireMordred/Sapphire.git sapphire
-cd sapphire
-git submodule init
+git clone --recursive https://github.com/SapphireMordred/Sapphire.git sapphire
+
+#required for current client version. Otherwise checkout the appropriate version for your client
+git checkout develop 
 ```
 
 ### Compile
