@@ -67,6 +67,9 @@ After installing all dependencies, you can proceed to [download](#download), [bu
 
 ```shell
 git clone --recursive https://github.com/SapphireMordred/Sapphire.git sapphire
+
+#required for current client version. Otherwise checkout the appropriate version for your client
+git checkout develop 
 ```
 
 
