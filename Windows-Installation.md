@@ -99,7 +99,7 @@ These screenshots will assume you're installing MySQL. The MariaDB ones should l
 
    3c. **NOTE**: The architecture matters! Please install 64-bit MySQL, and compile Sapphire for x64.32-bit support has been dropped.
 
-4. Wait for installation to complete.
+4. Wait for the installation to complete.
 
    4a. If you installed a server, you will be guided through setup.
 
@@ -107,15 +107,15 @@ These screenshots will assume you're installing MySQL. The MariaDB ones should l
 
 #### Installing Visual Studio 2019 with C++ and C# support
 
-1. Download the Visual Studio 2019 installer and open it. (The community edition is fine!) **NOTE:** These screenshots are from Visual Studio 2017. The 2019 installer is basically the same. Make sure you have the latest version of VS2019 and the MSVC v142 - VS 2019 C++ x64/x86 build tools package. It should be selected by default.
+1. Download the Visual Studio 2019 installer and open it. (The community edition is fine!) **NOTE: These screenshots may not show the latest version of Visual Studio.** The 2019 installer is basically the same. Make sure you have the latest version of VS2019 and the MSVC v142 - VS 2019 C++ x64/x86 build tools package. It should be selected by default.
 
-   ![VS2017 download](https://i.imgur.com/ES38HzD.png)
+   ![VS2019 download](https://i.imgur.com/vqwL6Aj.png)
 2. Run the installer selecting the .Net Desktop development and Desktop development with C++ options.
 
-   ![VS2017 Install 1](https://i.imgur.com/MPxTVnW.png)
+   ![VS2019 Install 1](https://i.imgur.com/u4bhKGq.png)
 3. Switch to Individual components. You'll need to also select NuGet for installation. Select any additional features as needed. You can always add them later.
 
-   ![VS2017 Install 2](https://i.imgur.com/RzKVFe7.png)
+   ![VS2019 Install 2](https://i.imgur.com/5YzMbGS.png)
 4. Wait for the installation to complete. You will be prompted to restart your computer.
    ​
 ### Build the Project
@@ -130,7 +130,6 @@ These screenshots will assume you're installing MySQL. The MariaDB ones should l
    3a. Your MySQL installation will need to match your Build Configuruation. (Make sure you install **64 bit** versions.)
 
 4. Build the solution. Depending on how your Visual Studio is configured, you can build by:
-   `CMake` menu > `Build All`
    `Build` menu > `Build All`
    Right-click the CMakeLists.txt file and select `Build`
 
