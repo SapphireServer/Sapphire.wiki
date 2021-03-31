@@ -29,8 +29,8 @@ Sapphire will also operate correctly (save for unforeseen issues) within the Win
 
 - [Visual Studio 2019](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=16)
 Visual Studio 2019 has breaking changes. Older versions may not work.
-- MySQL Server 5.7. MySQL 8.0 is not compatible. Use this if you already have it.
-Alternatively, [MariaDB 10.3/10.4/10.5](https://downloads.mariadb.org/) **(Recommended)**
+- MySQL Server 5.7. MySQL 8.0 is not compatible. Only use this if you already have it installed. MariaDB is less hassle.
+- Alternatively, [MariaDB 10.3/10.4/10.5](https://downloads.mariadb.org/) **(Recommended)**
 - MySQL client (optional) ex: [HeidiSQL](https://www.heidisql.com/download.php)
 - [Git](https://git-scm.com/download/win) or a graphical Git client like [GitKraken](https://www.gitkraken.com)
 
@@ -84,7 +84,7 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
 #### Install MySQL 5.7 or MariaDB 10.3, 10.4, or 10.5
 
-These screenshots will assume you're installing MySQL. The MariaDB ones should look similar.
+These screenshots will assume you're installing MySQL. The MariaDB ones should look similar. **We really recommend to just install MariaDB so you can skip the hassle that is MySQL's awful installer and hidden packages.**
 
 1. Download the MySQL 5.7 installer (web or full is fine)
    1a. If you download the web installer, you will need to manually filter 
@@ -97,7 +97,7 @@ These screenshots will assume you're installing MySQL. The MariaDB ones should l
 
    3b. Otherwise, make sure to install the server and server data files too.
 
-   3c. **NOTE**: The architecture matters! Please install 64-bit MySQL, and compile Sapphire for x64.32-bit support has been dropped.
+   3c. **NOTE**: The architecture matters! Please install 64-bit MySQL, and compile Sapphire for x64. 32-bit support has been dropped.
 
 4. Wait for the installation to complete.
 
