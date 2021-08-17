@@ -31,7 +31,7 @@ yum install -y cmake git libmariadb-devel zlib-devel
 
 After installing all dependencies, you can proceed to [download](#download), [build](#build), and [configure](#configure).
 
-Care must be taken when considering versioning for libraries (such as Boost), especially in rolling release distros such as Arch Linux, in which you must take extra steps to make sure you're targeting the correct version.
+Care must be taken when considering versioning for libraries, especially in rolling release distros such as Arch Linux, in which you must take extra steps to make sure you're targeting the correct version.
 
 ### Debian/Ubuntu
 
