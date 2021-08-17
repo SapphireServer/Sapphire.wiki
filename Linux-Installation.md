@@ -26,7 +26,7 @@ yum groupinstall -y development
 
 Install development headers and tools:
 ```shell
-yum install -y cmake git libmysqlclient-devel zlib-devel
+yum install -y cmake git libmariadb-devel zlib-devel
 ```
 
 After installing all dependencies, you can proceed to [download](#download), [build](#build), and [configure](#configure).
@@ -42,7 +42,7 @@ apt install -y build-essential
 
 Install development headers and tools:
 ```shell
-apt install cmake git libmysqlclient-dev zlib1g-dev
+apt install cmake git libmariadb-dev zlib1g-dev
 ```
 
 After installing all dependencies, you can proceed to [download](#download), [build](#build), and [configure](#configure).
