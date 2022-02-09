@@ -23,14 +23,14 @@
 
 If you're not sure what this is, you can [skip this section](#prerequisites) and continue onto the general Windows installation guide, otherwise keep reading.
 
-Sapphire will also operate correctly (save for unforeseen issues) within the Windows Linux Subsystem (WSL) and is actively tested in this environment. While setup will not covered in this guide, please note that it does work and you may prefer to use this environment for development over the standard Windows development environment. You can refer to the [Linux Installation Guide](https://github.com/SapphireServer/Sapphire/wiki/Linux-Installation) as the steps are the same regardless of where your Linux installation is hosted. CLion has a very stable integration for WSL which may be preferable over Visual Studio.
+Sapphire will also operate correctly (save for unforeseen issues) within the Windows Linux Subsystem (WSL) and is actively tested in this environment. While setup will not be covered in this guide, please note that it does work and you may prefer to use this environment for development over the standard Windows development environment. You can refer to the [Linux Installation Guide](https://github.com/SapphireServer/Sapphire/wiki/Linux-Installation) as the steps are the same regardless of where your Linux installation is hosted. CLion has a very stable integration for WSL which may be preferable over Visual Studio.
 
 ### Prerequisites
 
-- [Visual Studio 2019](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=16)
-Visual Studio 2019 has breaking changes. Older versions may not work.
-- MySQL Server 5.7. MySQL 8.0 is not compatible. Only use this if you already have it installed. MariaDB is less hassle.
-- Alternatively, [MariaDB 10.3/10.4/10.5](https://downloads.mariadb.org/) **(Recommended)**
+- [Visual Studio 2022](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=17)
+Visual Studio 2022 has breaking changes. Older versions may not work.
+- ~~MySQL Server 5.7. MySQL 8.0 is not compatible. Only use this if you already have it installed.~~ MariaDB is less hassle.
+- Alternatively, [MariaDB 10.3 to 10.7](https://downloads.mariadb.org/) **(Recommended)**
 - MySQL client (optional) ex: [HeidiSQL](https://www.heidisql.com/download.php)
 - [Git](https://git-scm.com/download/win) or a graphical Git client like [GitKraken](https://www.gitkraken.com)
 
@@ -63,6 +63,7 @@ Installation of these will be explained later in the guide.
   ```
   ![Sapphire launcher](https://i.imgur.com/GidIjeM.png)
 
+##### NOTE: If you're working with another branch, please make to switch to it first!
 
 #### Visual Git client
 
@@ -80,24 +81,23 @@ Using [GitKraken](https://www.gitkraken.com) as example:
 
 3. Clone the Sapphire Launcher repository from https://github.com/SapphireServer/SapphireLauncher.git
 
+##### NOTE: If you're working with another branch, please make to switch to it first!
+
 ### Setup Development Environment
 
-#### Install MySQL 5.7 or MariaDB 10.3, 10.4, or 10.5
+#### Install MySQL 5.7 or MariaDB
 
-These screenshots will assume you're installing MySQL. The MariaDB ones should look similar. **We really recommend to just install MariaDB so you can skip the hassle that is MySQL's awful installer and hidden packages.**
+**We really recommend to just install MariaDB so you can skip the hassle that is MySQL's awful installer and hidden packages.**
 
-1. Download the MySQL 5.7 installer (web or full is fine)
-   1a. If you download the web installer, you will need to manually filter 
-   ![MySQL Versions Selector](https://i.imgur.com/AIRvCDb.png)
-2. Select Custom as your installation type.
-3. Choose the latest version of MySQL 5.7, x64.
+1. Download the MariaDB 10.7 installer (MSI)
+2. Proceed through installation. The defaults are fine, but if you change them, you'll need to remember what you edited.
+    ![Defaults](https://i.imgur.com/EWUSFLw.png)
+   
+   2a. If you only need development headers and libraries, you can deselect everything else.
+   
+   ![JustLibs](https://i.imgur.com/8udWWsB.png)
 
-   3a. If you only need development headers and libraries, you can deselect everything else.
-   ![Justlibs](https://i.imgur.com/8sD7hxt.png)
-
-   3b. Otherwise, make sure to install the server and server data files too.
-
-   3c. **NOTE**: The architecture matters! Please install 64-bit MySQL, and compile Sapphire for x64. 32-bit support has been dropped.
+   2c. **NOTE**: The architecture matters! Please install 64-bit Database Server, and compile Sapphire for x64. 32-bit support has been dropped.
 
 4. Wait for the installation to complete.
 
@@ -105,22 +105,22 @@ These screenshots will assume you're installing MySQL. The MariaDB ones should l
 
    4b. If you only installed development headers and libraries, you can cancel out of product configuration.
 
-#### Installing Visual Studio 2019 with C++ and C# support
+#### Installing Visual Studio 2022 with C++ and C# support
 
-1. Download the Visual Studio 2019 installer and open it. (The community edition is fine!) **NOTE: These screenshots may not show the latest version of Visual Studio.** The 2019 installer is basically the same. Make sure you have the latest version of VS2019 and the MSVC v142 - VS 2019 C++ x64/x86 build tools package. It should be selected by default.
+1. Download the Visual Studio 2022 installer and open it. (The community edition is fine!) **NOTE: These screenshots may not show the latest version of Visual Studio.** The 2022 installer is basically the same. Make sure you have the latest version of VS2022 and the MSVC v143 - VS 2022 C++ x64/x86 build tools package. It should be selected by default.
 
-   ![VS2019 download](https://i.imgur.com/vqwL6Aj.png)
+   ![VS2022 download](https://i.imgur.com/vqwL6Aj.png)
 2. Run the installer selecting the .Net Desktop development and Desktop development with C++ options.
 
-   ![VS2019 Install 1](https://i.imgur.com/u4bhKGq.png)
+   ![VS2022 Install 1](https://i.imgur.com/LLYVYgV.png)
 3. Switch to Individual components. You'll need to also select NuGet for installation. Select any additional features as needed. You can always add them later.
 
-   ![VS2019 Install 2](https://i.imgur.com/5YzMbGS.png)
+   ![VS2022 Install 2](https://i.imgur.com/Zf5EzsO.png)
 4. Wait for the installation to complete. You will be prompted to restart your computer.
    ​
 ### Build the Project
 
-1. Open Visual Studio 2019
+1. Open Visual Studio 2022
 
 2. Using the "Open Folder" file option, browse to the Sapphire source code folder. The project should open and CMake may begin generating a cache automatically. 
 
