@@ -1,4 +1,14 @@
-## Welcome to the Sapphire wiki!
+# This wiki is deprecated and has moved! - https://sapphire.xiv.dev/
+
+FFXIV 3.x is our new focus and is under active development.
+The new wiki for 3.x branches can be found in https://sapphire.xiv.dev/.
+
+The wiki below is intended for **old/deprecated branches that target FFXIV 4.0~5.58**.
+
+
+![](https://1852825540-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FoWEO5F5fxBARvfBEby5l%2Fuploads%2FN0KFeaD6TNNdujlRXgrw%2Fsapphire_logo.png?alt=media&token=79fdc373-8bf7-41e0-bf66-fb3eaf67d2ca)
+
+## Welcome to the Sapphire wiki! (FFXIV 4.0~5.58)
 
 1. [What is Sapphire?](#what-is-sapphire)
 2. [Is it stable?](#is-it-stable)
@@ -47,6 +57,6 @@ For bug reports, please see [GitHub Issues](https://github.com/SapphireMordred/S
 
 ## What client version do I need/How do I get the correct client version?
 
-We are not allowed to distribute the FFXIV client or any related content.
+We are not allowed to distribute the FFXIV client or any copyrighted content.
 
-For 3.x branches such as ThreePointThree, we provide a list of patch names that we target for development and use.
+Acquiring the correct client along with patching to the correct version is an exercise left to the user.
