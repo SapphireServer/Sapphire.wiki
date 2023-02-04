@@ -44,3 +44,9 @@ Pull requests to Sapphire are welcome. Please see documentation on the sidebar t
 ## How can I get help?
 
 For bug reports, please see [GitHub Issues](https://github.com/SapphireMordred/Sapphire/issues). You can also discuss problems in the #troubleshooting channel on [Discord](https://discord.gg/xxcdCER).
+
+## What client version do I need/How do I get the correct client version?
+
+We are not allowed to distribute the FFXIV client or any related content.
+
+For 3.x branches such as ThreePointThree, we provide a list of patch names that we target for development and use.
