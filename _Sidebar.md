@@ -1,5 +1,7 @@
 ![FFXIV Sapphire](http://i.imgur.com/I4bj1tR.png)
 
+## Deprecated (4.0~5.58)
+
 **Getting Started**    
 [About](Home)    
 [Installation](Building)     
